@@ -1,14 +1,13 @@
 ---
 layout: page
-title: Radical Squares of Consecutive Integers
-date: 2026-12-09
-category: Research
-description: Cofactor structure, Pell orbits, and fixed-radical rigidity.
-status: Working manuscript
 permalink: /research/radical-squares-of-consecutive-integers/
-pdf_file:
+title: Radical Squares of Consecutive Integers
+date: 2026-11-22
+status: Working manuscript
+category: Research
+description: ""
+pdf_file: /assets/uploads/documents/radical-squares-paper-ak.pdf
 ---
-
 ## Problem
 
 This project studies the Diophantine equation
