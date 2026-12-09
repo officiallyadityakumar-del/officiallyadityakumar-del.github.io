@@ -11,6 +11,9 @@
 }
 #navbar .navbar-collapse-main {
   display: flex !important;
+  visibility: visible !important;
+  width: auto;
+  flex-basis: auto;
 }
 @media (max-width: 991.98px) {
   #navbar .navbar-toggler-main {
@@ -18,6 +21,7 @@
   }
   #navbar .navbar-collapse-main {
     display: none !important;
+    width: 100%;
   }
   #navbar .navbar-collapse-main.show {
     display: block !important;
@@ -50,6 +54,7 @@
 }
 #navbar .navbar-menu-list {
   display: flex;
+  flex-direction: row;
   flex-wrap: nowrap;
   align-items: center;
   justify-content: flex-end;
