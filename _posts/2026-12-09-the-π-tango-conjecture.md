@@ -18,6 +18,7 @@ tags:
   - Integer Dynamics
   - Open Problems
 ---
+
 # The π-Tango Conjecture
 
 I've been playing around with a Collatz-type integer iteration, but instead of using a fixed multiplier, I wanted to use something related to the distribution of prime numbers.
