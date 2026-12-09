@@ -72,7 +72,7 @@ nav_order: 7
 
 <p class="bookshelf-results" id="bookshelf-results" aria-live="polite">Showing {{ books.size }} books</p>
 
-<div class="bookshelf-grid" id="bookshelf-grid">
+<div class="bookshelf-grid" id="bookshelf-grid" data-cover-matches="{{ site.data.book_covers.size }}">
 {% for book in books %}
   {% assign extra = site.data.book_enrichment[book.slug] %}
   {% assign category = extra.category | default: book.category %}
