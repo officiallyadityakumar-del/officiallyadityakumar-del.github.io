@@ -24,7 +24,7 @@ content:
     operations: { rename: false }
     filename:
       template: "{fields.record_id}.md"
-      field: create
+      field: false
     view:
       primary: title
       fields: [record_id, title, status, date]
