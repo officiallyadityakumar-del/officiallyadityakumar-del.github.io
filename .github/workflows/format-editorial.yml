@@ -32,9 +32,10 @@ jobs:
         run: |
           npx prettier --write \
             README.md _config.yml .pages.yml \
+            _includes/header.liquid assets/css/site-overrides.css \
             _conjectures/ak-001.md \
             _pages/about.md _pages/about-page.md _pages/blog.md \
-            _pages/conjectures.md _pages/notes.md _pages/projects.md \
+            _pages/more.md _pages/notes.md _pages/projects.md \
             _pages/publications.md _pages/moments.md _pages/books.md _pages/cv.md \
             _projects/2026-12-09-radical-squares-of-consecutive-integers.md
       - name: Commit formatting changes
@@ -45,6 +46,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md _config.yml .pages.yml _conjectures _pages _projects
+          git add README.md _config.yml .pages.yml _includes/header.liquid assets/css/site-overrides.css _conjectures _pages _projects
           git commit -m "style: format website content"
           git push origin "HEAD:${{ github.ref_name }}"
