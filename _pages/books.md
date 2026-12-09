@@ -82,6 +82,7 @@ nav_order: 7
   {% assign tags = book.tags | default: extra.tags %}
   {% assign series = book.series | default: extra.series %}
   {% assign series_number = book.series_number | default: extra.series_number %}
+  {% assign cover_url = book.cover_url | default: site.data.book_covers[book.slug] %}
   {% assign status = book.reading_status | default: "Unspecified" %}
   {% capture searchable_text %}{{ book.title }} {{ book.author }} {{ category }} {{ subcategory }} {{ description }} {% for tag in tags %}{{ tag }} {% endfor %} {{ series }}{% endcapture %}
   <article class="bookshelf-card"
@@ -93,8 +94,23 @@ nav_order: 7
     data-status="{{ status | slugify }}"
     data-search="{{ searchable_text | strip_newlines | strip_html | downcase | escape }}">
     <div class="bookshelf-card-main">
-      {% if book.cover %}
-        <div class="bookshelf-cover"><img src="{{ book.cover | relative_url }}" alt="Cover of {{ book.title | escape }}" loading="lazy"></div>
+      {% if book.cover or cover_url %}
+        <div class="bookshelf-cover">
+          <img
+            src="{% if book.cover %}{{ book.cover | relative_url }}{% else %}{{ cover_url | escape }}{% endif %}"
+            alt="Cover of {{ book.title | escape }}"
+            loading="lazy"
+            decoding="async"
+            referrerpolicy="no-referrer"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          >
+          <div class="bookshelf-cover-fallback bookshelf-cover-placeholder bookshelf-cover-{{ category | slugify }}" aria-hidden="true">
+            <span class="bookshelf-cover-subject">{{ category }}</span>
+            <span class="bookshelf-cover-mark">{{ category | slice: 0 }}</span>
+            <span class="bookshelf-cover-title">{{ book.title }}</span>
+            <span class="bookshelf-cover-author">{{ book.author }}</span>
+          </div>
+        </div>
       {% else %}
         <div class="bookshelf-cover bookshelf-cover-placeholder bookshelf-cover-{{ category | slugify }}" aria-hidden="true">
           <span class="bookshelf-cover-subject">{{ category }}</span>
@@ -144,6 +160,7 @@ nav_order: 7
 .bookshelf-card-main { display: flex; align-items: flex-start; gap: .9rem; }
 .bookshelf-cover { flex: 0 0 86px; width: 86px; min-height: 116px; overflow: hidden; border-radius: .5rem; border: 1px solid var(--global-divider-color); background: var(--global-bg-color); }
 .bookshelf-cover img { display: block; width: 100%; height: 116px; object-fit: cover; }
+.bookshelf-cover-fallback { display: none; width: 100%; height: 116px; box-sizing: border-box; }
 .bookshelf-cover-placeholder { display: flex; min-height: 116px; flex-direction: column; justify-content: space-between; padding: .55rem; background: linear-gradient(145deg, color-mix(in srgb, var(--global-theme-color) 24%, var(--global-bg-color)), var(--global-card-bg-color, var(--global-bg-color))); color: var(--global-text-color); }
 .bookshelf-cover-subject { font-size: .48rem; line-height: 1.2; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
 .bookshelf-cover-mark { font-family: Georgia,serif; font-size: 2rem; line-height: 1; opacity: .78; }

@@ -203,6 +203,10 @@ content:
       - name: cover
         type: image
         options: { media: images, path: assets/uploads/images }
+      - name: cover_url
+        label: External cover image URL
+        description: Optional direct image URL. A local uploaded cover takes priority.
+        type: string
       - { name: remarks, type: text }
       - { name: rating, type: number }
   - name: moments
