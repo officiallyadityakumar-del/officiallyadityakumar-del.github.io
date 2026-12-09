@@ -11,10 +11,15 @@ pagination:
   per_page: 5
 ---
 <div class="post">
-{% for post in paginator.posts %}
+{% assign posts = paginator.posts %}
+{% if posts.size == 0 %}
+<p>There are no blog posts yet. New writing will appear here as it is published.</p>
+{% else %}
+{% for post in posts %}
 <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
 <p>{{ post.description }}</p>
 <p class="post-meta">{{ post.date | date: "%B %d, %Y" }}</p>
 {% endfor %}
 {% include pagination.liquid %}
+{% endif %}
 </div>
