@@ -18,9 +18,11 @@ Built with **al-folio v1.x**, Jekyll, GitHub Pages, and Pages CMS.
 
 ## Editing content
 
-The repository includes a [Pages CMS configuration](.pages.yml). Open [Pages CMS](https://app.pagescms.org/), connect this repository, and select the **editorial** branch when making draft changes.
+The repository includes a [Pages CMS configuration](.pages.yml). Open [Pages CMS](https://app.pagescms.org/), connect this repository, and select the **`main` branch** for normal editing.
 
-Each saved edit becomes a Git commit on that branch. Open a pull request from `editorial` to `main` to review changes before they are published.
+**Use `main) for anything you want on the live website.** Each Pages CMS save creates a Git commit on the selected branch. A save to `main` triggers the production Jekyll build and publishes the result to GitHub Pages when the workflow succeeds. Saves to `editorial` are drafts only; they do not appear on the public website until they are merged into `main`.
+
+The Pages CMS sidebar also includes **Rebuild live website**, which manually reruns the production build from `main`. You normally will not need it because saves to `main` deploy automatically.
 
 For a new conjecture, use the Conjecture Archive form and assign the next permanent ID. Keep computational evidence, heuristics, partial proofs, and established theorems clearly distinguished.
 

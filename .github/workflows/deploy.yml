@@ -7,6 +7,10 @@ on:
       - main
     paths:
       - "assets/**"
+      - "_data/**"
+      - "**/*.json"
+      - "**/*.yaml"
+      - ".pages.yml"
       - "**.bib"
       - "**.html"
       - "**.js"
@@ -34,6 +38,10 @@ on:
       - main
     paths:
       - "assets/**"
+      - "_data/**"
+      - "**/*.json"
+      - "**/*.yaml"
+      - ".pages.yml"
       - "**.bib"
       - "**.html"
       - "**.js"
@@ -56,6 +64,12 @@ on:
       - "!docs/INSTALL.md"
       - "!README.md"
   workflow_dispatch:
+    inputs:
+      payload:
+        description: Pages CMS action context
+        required: false
+        type: string
+        default: "{}"
 
 permissions:
   contents: write

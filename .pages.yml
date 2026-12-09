@@ -160,8 +160,11 @@ content:
       default: { sort: date, order: desc }
     fields:
       - name: layout
+        label: Page layout
+        description: Kept as "post" so Jekyll renders this entry with the site's blog layout.
         type: string
         default: post
+        readonly: true
       - { name: title, type: string, required: true }
       - name: date
         label: Published date (India time)
@@ -180,7 +183,7 @@ content:
     filename: "{primary}.md"
     view:
       primary: title
-      fields: [title, author, category, difficulty, reading_status, series]
+      fields: [title, author, category, difficulty, reading_status, cover, series]
       default: { sort: title, order: asc }
     fields:
       - { name: title, type: string, required: true }
@@ -188,9 +191,25 @@ content:
       - name: reading_status
         label: Reading status
         type: select
-        default: Unspecified
-        options: { values: [Unspecified, Owned, Reading, Read, To read] }
-      - { name: category, type: string }
+        default: Read
+        options: { values: [Read, Reading, To read, Owned, Unspecified] }
+      - name: category
+        type: select
+        options:
+          values:
+            - Mathematics
+            - Number Theory
+            - Computer Science
+            - Engineering
+            - Physics
+            - Medicine
+            - History
+            - Mystery & Crime
+            - Philosophy
+            - Literature
+            - Personal Development
+            - Social Thought
+            - Children's Literature
       - { name: subcategory, type: string }
       - name: difficulty
         label: Reading difficulty
@@ -228,6 +247,17 @@ content:
         options: { media: images, path: assets/uploads/images }
       - { name: public, label: Approved for public display, type: boolean, default: false }
       - { name: album, type: string }
+actions:
+  - name: rebuild-live-site
+    label: Rebuild live website
+    workflow: deploy.yml
+    ref: main
+    scope: sidebar
+    confirm:
+      title: Rebuild the live website?
+      message: This rebuilds the public site from main. Save CMS edits to main before running it.
+      button: Rebuild site
+
 settings:
   content: { merge: true }
   commit:
