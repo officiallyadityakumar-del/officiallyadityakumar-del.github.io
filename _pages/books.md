@@ -2,7 +2,7 @@
 layout: page
 title: My Bookshelf
 permalink: /bookshelf/
-description: A searchable catalogue of books across mathematics, science, engineering, philosophy, history and literature.
+description: A searchable catalogue of books I have read across mathematics, science, engineering, philosophy, history and literature.
 nav: true
 nav_order: 7
 ---
@@ -11,7 +11,7 @@ nav_order: 7
 
 <div class="bookshelf-intro">
   <p class="bookshelf-eyebrow">READ · STUDY · EXPLORE</p>
-  <p class="bookshelf-lede">A growing catalogue of books across mathematics, science, engineering, philosophy, history and fiction. Search by title, author or topic, then narrow the list by subject, difficulty or reading status.</p>
+  <p class="bookshelf-lede">A catalogue of books I have read across mathematics, science, engineering, philosophy, history and fiction. Search by title, author or topic, then narrow the list by subject, difficulty or reading status.</p>
   <p class="bookshelf-total"><strong>{{ books.size }}</strong> books in the catalogue</p>
 </div>
 
