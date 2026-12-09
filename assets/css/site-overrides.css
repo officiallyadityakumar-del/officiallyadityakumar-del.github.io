@@ -289,7 +289,9 @@
   border: 1px solid var(--global-divider-color);
   border-radius: 0.8rem;
   background: color-mix(in srgb, var(--global-bg-color) 94%, var(--global-theme-color));
-  transition: border-color 150ms ease, transform 150ms ease;
+  transition:
+    border-color 150ms ease,
+    transform 150ms ease;
 }
 .research-project-card:hover {
   border-color: var(--global-theme-color);
