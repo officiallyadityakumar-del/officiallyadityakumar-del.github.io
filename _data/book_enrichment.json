@@ -11,12 +11,7 @@
     "subcategory": "Calculus foundations",
     "difficulty": "Beginner",
     "description": "A friendly introduction to differentiation and integration that builds intuition for the central ideas of calculus through clear explanations and worked examples.",
-    "tags": [
-      "Calculus",
-      "Differentiation",
-      "Integration",
-      "Mathematical foundations"
-    ]
+    "tags": ["Calculus", "Differentiation", "Integration", "Mathematical foundations"]
   },
   "how-to-prove-it-a-structured-approach": {
     "category": "Mathematics",
@@ -37,24 +32,14 @@
     "subcategory": "Mathematical problem solving",
     "difficulty": "Intermediate",
     "description": "Develops problem-solving strategies through heuristics, mathematical creativity and challenging problems drawn from olympiad-style mathematics.",
-    "tags": [
-      "Problem solving",
-      "Olympiad mathematics",
-      "Heuristics",
-      "Mathematical creativity"
-    ]
+    "tags": ["Problem solving", "Olympiad mathematics", "Heuristics", "Mathematical creativity"]
   },
   "104-number-theory-problems": {
     "category": "Number Theory",
     "subcategory": "Olympiad and contest number theory",
     "difficulty": "Advanced",
     "description": "A collection of demanding number theory problems involving divisibility, congruences, primes and Diophantine equations, designed to develop flexible mathematical reasoning.",
-    "tags": [
-      "Number theory",
-      "Olympiad",
-      "Diophantine equations",
-      "Congruences"
-    ]
+    "tags": ["Number theory", "Olympiad", "Diophantine equations", "Congruences"]
   },
   "a-friendly-introduction-to-number-theory": {
     "category": "Number Theory",
@@ -75,36 +60,21 @@
     "subcategory": "Classical number theory",
     "difficulty": "Advanced",
     "description": "A broad treatment of classical number theory, including divisibility, congruences, arithmetic functions, quadratic residues and related foundational results.",
-    "tags": [
-      "Number theory",
-      "Arithmetic functions",
-      "Quadratic residues",
-      "Classical mathematics"
-    ]
+    "tags": ["Number theory", "Arithmetic functions", "Quadratic residues", "Classical mathematics"]
   },
   "not-always-buried-deep-a-second-course-in-elementary-number-theory": {
     "category": "Number Theory",
     "subcategory": "Advanced elementary number theory",
     "difficulty": "Advanced",
     "description": "A second course in elementary number theory that explores deeper results and less familiar connections beyond a standard introductory syllabus.",
-    "tags": [
-      "Number theory",
-      "Advanced topics",
-      "Primes",
-      "Diophantine equations"
-    ]
+    "tags": ["Number theory", "Advanced topics", "Primes", "Diophantine equations"]
   },
   "linear-algebra-done-right": {
     "category": "Mathematics",
     "subcategory": "Linear algebra",
     "difficulty": "Advanced",
     "description": "Presents linear algebra through vector spaces and linear transformations, developing eigenvalues, invariant subspaces and the structure of finite-dimensional spaces.",
-    "tags": [
-      "Linear algebra",
-      "Vector spaces",
-      "Linear transformations",
-      "Eigenvalues"
-    ]
+    "tags": ["Linear algebra", "Vector spaces", "Linear transformations", "Eigenvalues"]
   },
   "abstract-algebra": {
     "category": "Mathematics",
@@ -125,12 +95,7 @@
     "subcategory": "Complex analysis",
     "difficulty": "Advanced",
     "description": "Develops the theory of functions of a complex variable, including analytic functions, contour integration, residues, conformal mappings and their applications.",
-    "tags": [
-      "Complex analysis",
-      "Holomorphic functions",
-      "Residues",
-      "Conformal mapping"
-    ]
+    "tags": ["Complex analysis", "Holomorphic functions", "Residues", "Conformal mapping"]
   },
   "introduction-to-algorithms": {
     "category": "Computer Science",
@@ -144,156 +109,91 @@
     "subcategory": "Analytic number theory",
     "difficulty": "Advanced",
     "description": "Introduces analytic methods in number theory through arithmetic functions, Dirichlet series, congruences and the study of prime numbers.",
-    "tags": [
-      "Analytic number theory",
-      "Arithmetic functions",
-      "Dirichlet series",
-      "Primes"
-    ]
+    "tags": ["Analytic number theory", "Arithmetic functions", "Dirichlet series", "Primes"]
   },
   "multiplicative-number-theory": {
     "category": "Number Theory",
     "subcategory": "Multiplicative number theory",
     "difficulty": "Research",
     "description": "A classic treatment of multiplicative number theory, focusing on arithmetic functions, Dirichlet characters, L-functions and the distribution of primes.",
-    "tags": [
-      "Multiplicative number theory",
-      "L-functions",
-      "Dirichlet characters",
-      "Primes"
-    ]
+    "tags": ["Multiplicative number theory", "L-functions", "Dirichlet characters", "Primes"]
   },
   "introduction-to-analytic-and-probabilistic-number-theory": {
     "category": "Number Theory",
     "subcategory": "Analytic and probabilistic number theory",
     "difficulty": "Research",
     "description": "Explores analytic and probabilistic tools for understanding arithmetic functions and the distribution of integers, with substantial development of modern techniques.",
-    "tags": [
-      "Analytic number theory",
-      "Probabilistic number theory",
-      "Arithmetic functions",
-      "Distribution"
-    ]
+    "tags": ["Analytic number theory", "Probabilistic number theory", "Arithmetic functions", "Distribution"]
   },
   "anatomy-of-integers": {
     "category": "Number Theory",
     "subcategory": "Analytic number theory and the structure of integers",
     "difficulty": "Advanced",
     "description": "Studies the multiplicative structure of integers through arithmetic functions, smooth numbers, prime factors, Dirichlet characters and sieve methods. The full title is Analytic Number Theory: Exploring the Anatomy of Integers.",
-    "tags": [
-      "Analytic number theory",
-      "Smooth numbers",
-      "Arithmetic functions",
-      "Sieve methods"
-    ]
+    "tags": ["Analytic number theory", "Smooth numbers", "Arithmetic functions", "Sieve methods"]
   },
   "analytic-number-theory": {
     "category": "Number Theory",
     "subcategory": "Modern analytic number theory",
     "difficulty": "Research",
     "description": "An advanced reference on modern analytic number theory, covering exponential sums, L-functions, sieve methods and powerful analytical techniques.",
-    "tags": [
-      "Analytic number theory",
-      "Exponential sums",
-      "L-functions",
-      "Sieve theory"
-    ]
+    "tags": ["Analytic number theory", "Exponential sums", "L-functions", "Sieve theory"]
   },
   "an-introduction-to-sieve-methods-and-their-applications": {
     "category": "Number Theory",
     "subcategory": "Sieve theory",
     "difficulty": "Advanced",
     "description": "Introduces sieve methods and their applications to prime numbers and arithmetic sequences, explaining the ideas behind major classical and modern sieves.",
-    "tags": [
-      "Sieve theory",
-      "Prime numbers",
-      "Arithmetic sequences",
-      "Analytic number theory"
-    ]
+    "tags": ["Sieve theory", "Prime numbers", "Arithmetic sequences", "Analytic number theory"]
   },
   "opera-de-cribro": {
     "category": "Number Theory",
     "subcategory": "Sieve theory",
     "difficulty": "Research",
     "description": "A substantial research-level account of sieve theory, presenting its foundations, refinements and applications to problems involving primes and arithmetic sequences.",
-    "tags": [
-      "Sieve theory",
-      "Prime numbers",
-      "Research mathematics",
-      "Arithmetic sequences"
-    ]
+    "tags": ["Sieve theory", "Prime numbers", "Research mathematics", "Arithmetic sequences"]
   },
   "sieve-methods": {
     "category": "Number Theory",
     "subcategory": "Sieve theory",
     "difficulty": "Research",
     "description": "A foundational reference on sieve methods, their mathematical framework and their applications to the distribution of primes and other arithmetic sequences.",
-    "tags": [
-      "Sieve theory",
-      "Primes",
-      "Arithmetic functions",
-      "Classical number theory"
-    ]
+    "tags": ["Sieve theory", "Primes", "Arithmetic functions", "Classical number theory"]
   },
   "additive-combinatorics": {
     "category": "Mathematics",
     "subcategory": "Additive combinatorics",
     "difficulty": "Research",
     "description": "Studies additive structure in sets using tools from combinatorics, harmonic analysis and number theory, including sumsets and Fourier-analytic methods.",
-    "tags": [
-      "Additive combinatorics",
-      "Sumsets",
-      "Fourier analysis",
-      "Combinatorics"
-    ]
+    "tags": ["Additive combinatorics", "Sumsets", "Fourier analysis", "Combinatorics"]
   },
   "a-computational-introduction-to-number-theory-and-algebra": {
     "category": "Computer Science",
     "subcategory": "Computational number theory and algebra",
     "difficulty": "Intermediate",
     "description": "Connects algebra and number theory with algorithms, including modular arithmetic, finite fields, primality testing, factoring and cryptographic applications.",
-    "tags": [
-      "Computational number theory",
-      "Algebra",
-      "Cryptography",
-      "Algorithms"
-    ]
+    "tags": ["Computational number theory", "Algebra", "Cryptography", "Algorithms"]
   },
   "algorithmic-number-theory-volume-1-efficient-algorithms": {
     "category": "Computer Science",
     "subcategory": "Algorithmic number theory",
     "difficulty": "Advanced",
     "description": "Explains efficient algorithms for number-theoretic problems, including modular arithmetic, primality testing, integer factorisation and computational techniques.",
-    "tags": [
-      "Algorithmic number theory",
-      "Primality testing",
-      "Factorisation",
-      "Algorithms"
-    ]
+    "tags": ["Algorithmic number theory", "Primality testing", "Factorisation", "Algorithms"]
   },
   "prime-numbers-a-computational-perspective": {
     "category": "Computer Science",
     "subcategory": "Computational number theory",
     "difficulty": "Advanced",
     "description": "Examines prime numbers from a computational perspective, with methods for primality testing, integer factorisation and large-scale mathematical computation.",
-    "tags": [
-      "Prime numbers",
-      "Primality testing",
-      "Factorisation",
-      "Computation"
-    ]
+    "tags": ["Prime numbers", "Primality testing", "Factorisation", "Computation"]
   },
   "prime-numbers-and-computer-methods-for-factorization": {
     "category": "Computer Science",
     "subcategory": "Integer factorisation and prime computation",
     "difficulty": "Advanced",
     "description": "Explores computer-based methods for finding primes and factoring integers, combining number-theoretic ideas with practical computational algorithms.",
-    "tags": [
-      "Prime numbers",
-      "Integer factorisation",
-      "Algorithms",
-      "Computation"
-    ]
+    "tags": ["Prime numbers", "Integer factorisation", "Algorithms", "Computation"]
   },
   "a-course-in-computational-algebraic-number-theory": {
     "category": "Computer Science",
@@ -307,36 +207,21 @@
     "subcategory": "Integer factorisation algorithms",
     "difficulty": "Research",
     "description": "A research collection documenting the theory and development of the Number Field Sieve, a major algorithm for factoring large integers.",
-    "tags": [
-      "Number Field Sieve",
-      "Factorisation",
-      "Computational number theory",
-      "Research"
-    ]
+    "tags": ["Number Field Sieve", "Factorisation", "Computational number theory", "Research"]
   },
   "every-patient-tells-a-story-medical-mysteries-and-the-art-of-diagnosis": {
     "category": "Medicine",
     "subcategory": "Clinical reasoning and diagnosis",
     "difficulty": "General Reader",
     "description": "Through real diagnostic stories, Lisa Sanders explores how clinicians gather evidence, interpret symptoms and listen carefully to patients when solving medical mysteries.",
-    "tags": [
-      "Medicine",
-      "Diagnosis",
-      "Clinical reasoning",
-      "Medical nonfiction"
-    ]
+    "tags": ["Medicine", "Diagnosis", "Clinical reasoning", "Medical nonfiction"]
   },
   "the-principia": {
     "category": "Physics",
     "subcategory": "Classical mechanics and mathematical physics",
     "difficulty": "Advanced",
     "description": "Newton's landmark work sets out the mathematical laws of motion and universal gravitation that shaped classical mechanics and the history of science.",
-    "tags": [
-      "Isaac Newton",
-      "Classical mechanics",
-      "Gravitation",
-      "History of science"
-    ]
+    "tags": ["Isaac Newton", "Classical mechanics", "Gravitation", "History of science"]
   },
   "the-discovery-of-india": {
     "category": "History",
@@ -357,24 +242,14 @@
     "subcategory": "Hercule Poirot mysteries",
     "difficulty": "General Reader",
     "description": "Hercule Poirot investigates a murder aboard the Orient Express, where a snowbound train and a group of passengers conceal a complicated web of motives.",
-    "tags": [
-      "Agatha Christie",
-      "Hercule Poirot",
-      "Mystery",
-      "Detective fiction"
-    ]
+    "tags": ["Agatha Christie", "Hercule Poirot", "Mystery", "Detective fiction"]
   },
   "the-murder-of-roger-ackroyd": {
     "category": "Mystery & Crime",
     "subcategory": "Hercule Poirot mysteries",
     "difficulty": "General Reader",
     "description": "Poirot investigates the death of Roger Ackroyd in a seemingly quiet English village, uncovering secrets and relationships beneath its respectable surface.",
-    "tags": [
-      "Agatha Christie",
-      "Hercule Poirot",
-      "Mystery",
-      "Detective fiction"
-    ]
+    "tags": ["Agatha Christie", "Hercule Poirot", "Mystery", "Detective fiction"]
   },
   "creativity-unleashing-the-forces-within": {
     "category": "Philosophy",
@@ -444,12 +319,7 @@
     "subcategory": "Young adult paranormal fantasy",
     "difficulty": "General Reader",
     "description": "In the Soul Screamers series, a supernatural mystery involving souls and dangerous bargains tests the loyalties and choices of its young characters.",
-    "tags": [
-      "Rachel Vincent",
-      "Paranormal fantasy",
-      "Young adult",
-      "Soul Screamers"
-    ],
+    "tags": ["Rachel Vincent", "Paranormal fantasy", "Young adult", "Soul Screamers"],
     "series": "Soul Screamers",
     "series_number": 2
   },
@@ -479,12 +349,7 @@
     "subcategory": "Russian philosophical fiction",
     "difficulty": "Advanced",
     "description": "Prince Myshkin's compassion and sincerity collide with a society shaped by pride, money and desire, raising questions about goodness and human nature.",
-    "tags": [
-      "Fyodor Dostoevsky",
-      "Russian literature",
-      "Compassion",
-      "Morality"
-    ]
+    "tags": ["Fyodor Dostoevsky", "Russian literature", "Compassion", "Morality"]
   },
   "demons": {
     "category": "Literature",
