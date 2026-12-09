@@ -1,0 +1,627 @@
+{
+  "how-to-build-a-car": {
+    "category": "Engineering",
+    "subcategory": "Formula One design and aerodynamics",
+    "difficulty": "General Reader",
+    "description": "Adrian Newey's account of a career designing championship-winning Formula One cars, with insight into aerodynamics, engineering trade-offs, technical innovation and the pressures of racing.",
+    "tags": ["Formula One", "Aerodynamics", "Automotive engineering", "Design"]
+  },
+  "calculus-made-easy": {
+    "category": "Mathematics",
+    "subcategory": "Calculus foundations",
+    "difficulty": "Beginner",
+    "description": "A friendly introduction to differentiation and integration that builds intuition for the central ideas of calculus through clear explanations and worked examples.",
+    "tags": ["Calculus", "Differentiation", "Integration", "Mathematical foundations"]
+  },
+  "how-to-prove-it-a-structured-approach": {
+    "category": "Mathematics",
+    "subcategory": "Mathematical logic and proof",
+    "difficulty": "Beginner",
+    "description": "A structured introduction to mathematical reasoning, logic, quantifiers, sets, relations and the techniques used to construct rigorous proofs.",
+    "tags": ["Proofs", "Logic", "Sets", "Mathematical reasoning"]
+  },
+  "book-of-proof": {
+    "category": "Mathematics",
+    "subcategory": "Mathematical logic and proof",
+    "difficulty": "Beginner",
+    "description": "A practical guide to proof-writing, covering propositional logic, quantifiers, induction, sets, functions, relations and elementary number theory.",
+    "tags": ["Proofs", "Logic", "Induction", "Discrete mathematics"]
+  },
+  "the-art-and-craft-of-problem-solving": {
+    "category": "Mathematics",
+    "subcategory": "Mathematical problem solving",
+    "difficulty": "Intermediate",
+    "description": "Develops problem-solving strategies through heuristics, mathematical creativity and challenging problems drawn from olympiad-style mathematics.",
+    "tags": ["Problem solving", "Olympiad mathematics", "Heuristics", "Mathematical creativity"]
+  },
+  "104-number-theory-problems": {
+    "category": "Number Theory",
+    "subcategory": "Olympiad and contest number theory",
+    "difficulty": "Advanced",
+    "description": "A collection of demanding number theory problems involving divisibility, congruences, primes and Diophantine equations, designed to develop flexible mathematical reasoning.",
+    "tags": ["Number theory", "Olympiad", "Diophantine equations", "Congruences"]
+  },
+  "a-friendly-introduction-to-number-theory": {
+    "category": "Number Theory",
+    "subcategory": "Elementary number theory",
+    "difficulty": "Beginner",
+    "description": "Introduces the patterns and structure of integers through primes, divisibility, modular arithmetic and accessible problems that connect computation with proof.",
+    "tags": ["Number theory", "Primes", "Divisibility", "Modular arithmetic"]
+  },
+  "elementary-number-theory": {
+    "category": "Number Theory",
+    "subcategory": "Elementary number theory",
+    "difficulty": "Intermediate",
+    "description": "A systematic undergraduate treatment of divisibility, prime numbers, congruences, quadratic residues and Diophantine equations.",
+    "tags": ["Number theory", "Primes", "Congruences", "Diophantine equations"]
+  },
+  "an-introduction-to-the-theory-of-numbers": {
+    "category": "Number Theory",
+    "subcategory": "Classical number theory",
+    "difficulty": "Advanced",
+    "description": "A broad treatment of classical number theory, including divisibility, congruences, arithmetic functions, quadratic residues and related foundational results.",
+    "tags": ["Number theory", "Arithmetic functions", "Quadratic residues", "Classical mathematics"]
+  },
+  "not-always-buried-deep-a-second-course-in-elementary-number-theory": {
+    "category": "Number Theory",
+    "subcategory": "Advanced elementary number theory",
+    "difficulty": "Advanced",
+    "description": "A second course in elementary number theory that explores deeper results and less familiar connections beyond a standard introductory syllabus.",
+    "tags": ["Number theory", "Advanced topics", "Primes", "Diophantine equations"]
+  },
+  "linear-algebra-done-right": {
+    "category": "Mathematics",
+    "subcategory": "Linear algebra",
+    "difficulty": "Advanced",
+    "description": "Presents linear algebra through vector spaces and linear transformations, developing eigenvalues, invariant subspaces and the structure of finite-dimensional spaces.",
+    "tags": ["Linear algebra", "Vector spaces", "Linear transformations", "Eigenvalues"]
+  },
+  "abstract-algebra": {
+    "category": "Mathematics",
+    "subcategory": "Abstract algebra",
+    "difficulty": "Advanced",
+    "description": "A comprehensive reference to groups, rings, fields, modules, Galois theory and the algebraic structures that unify many areas of mathematics.",
+    "tags": ["Abstract algebra", "Groups", "Rings", "Fields", "Galois theory"]
+  },
+  "principles-of-mathematical-analysis": {
+    "category": "Mathematics",
+    "subcategory": "Real analysis",
+    "difficulty": "Advanced",
+    "description": "A rigorous treatment of real analysis, including sequences, continuity, differentiation, integration, infinite series and metric spaces.",
+    "tags": ["Real analysis", "Rigorous proofs", "Continuity", "Metric spaces"]
+  },
+  "complex-analysis": {
+    "category": "Mathematics",
+    "subcategory": "Complex analysis",
+    "difficulty": "Advanced",
+    "description": "Develops the theory of functions of a complex variable, including analytic functions, contour integration, residues, conformal mappings and their applications.",
+    "tags": ["Complex analysis", "Holomorphic functions", "Residues", "Conformal mapping"]
+  },
+  "introduction-to-algorithms": {
+    "category": "Computer Science",
+    "subcategory": "Algorithms and data structures",
+    "difficulty": "Advanced",
+    "description": "A detailed introduction to algorithm design and analysis, covering sorting, data structures, graph algorithms, dynamic programming and computational complexity.",
+    "tags": ["Algorithms", "Data structures", "Graph theory", "Complexity"]
+  },
+  "introduction-to-analytic-number-theory": {
+    "category": "Number Theory",
+    "subcategory": "Analytic number theory",
+    "difficulty": "Advanced",
+    "description": "Introduces analytic methods in number theory through arithmetic functions, Dirichlet series, congruences and the study of prime numbers.",
+    "tags": ["Analytic number theory", "Arithmetic functions", "Dirichlet series", "Primes"]
+  },
+  "multiplicative-number-theory": {
+    "category": "Number Theory",
+    "subcategory": "Multiplicative number theory",
+    "difficulty": "Research",
+    "description": "A classic treatment of multiplicative number theory, focusing on arithmetic functions, Dirichlet characters, L-functions and the distribution of primes.",
+    "tags": ["Multiplicative number theory", "L-functions", "Dirichlet characters", "Primes"]
+  },
+  "introduction-to-analytic-and-probabilistic-number-theory": {
+    "category": "Number Theory",
+    "subcategory": "Analytic and probabilistic number theory",
+    "difficulty": "Research",
+    "description": "Explores analytic and probabilistic tools for understanding arithmetic functions and the distribution of integers, with substantial development of modern techniques.",
+    "tags": ["Analytic number theory", "Probabilistic number theory", "Arithmetic functions", "Distribution"]
+  },
+  "anatomy-of-integers": {
+    "category": "Number Theory",
+    "subcategory": "Analytic number theory and the structure of integers",
+    "difficulty": "Advanced",
+    "description": "Studies the multiplicative structure of integers through arithmetic functions, smooth numbers, prime factors, Dirichlet characters and sieve methods. The full title is Analytic Number Theory: Exploring the Anatomy of Integers.",
+    "tags": ["Analytic number theory", "Smooth numbers", "Arithmetic functions", "Sieve methods"]
+  },
+  "analytic-number-theory": {
+    "category": "Number Theory",
+    "subcategory": "Modern analytic number theory",
+    "difficulty": "Research",
+    "description": "An advanced reference on modern analytic number theory, covering exponential sums, L-functions, sieve methods and powerful analytical techniques.",
+    "tags": ["Analytic number theory", "Exponential sums", "L-functions", "Sieve theory"]
+  },
+  "an-introduction-to-sieve-methods-and-their-applications": {
+    "category": "Number Theory",
+    "subcategory": "Sieve theory",
+    "difficulty": "Advanced",
+    "description": "Introduces sieve methods and their applications to prime numbers and arithmetic sequences, explaining the ideas behind major classical and modern sieves.",
+    "tags": ["Sieve theory", "Prime numbers", "Arithmetic sequences", "Analytic number theory"]
+  },
+  "opera-de-cribro": {
+    "category": "Number Theory",
+    "subcategory": "Sieve theory",
+    "difficulty": "Research",
+    "description": "A substantial research-level account of sieve theory, presenting its foundations, refinements and applications to problems involving primes and arithmetic sequences.",
+    "tags": ["Sieve theory", "Prime numbers", "Research mathematics", "Arithmetic sequences"]
+  },
+  "sieve-methods": {
+    "category": "Number Theory",
+    "subcategory": "Sieve theory",
+    "difficulty": "Research",
+    "description": "A foundational reference on sieve methods, their mathematical framework and their applications to the distribution of primes and other arithmetic sequences.",
+    "tags": ["Sieve theory", "Primes", "Arithmetic functions", "Classical number theory"]
+  },
+  "additive-combinatorics": {
+    "category": "Mathematics",
+    "subcategory": "Additive combinatorics",
+    "difficulty": "Research",
+    "description": "Studies additive structure in sets using tools from combinatorics, harmonic analysis and number theory, including sumsets and Fourier-analytic methods.",
+    "tags": ["Additive combinatorics", "Sumsets", "Fourier analysis", "Combinatorics"]
+  },
+  "a-computational-introduction-to-number-theory-and-algebra": {
+    "category": "Computer Science",
+    "subcategory": "Computational number theory and algebra",
+    "difficulty": "Intermediate",
+    "description": "Connects algebra and number theory with algorithms, including modular arithmetic, finite fields, primality testing, factoring and cryptographic applications.",
+    "tags": ["Computational number theory", "Algebra", "Cryptography", "Algorithms"]
+  },
+  "algorithmic-number-theory-volume-1-efficient-algorithms": {
+    "category": "Computer Science",
+    "subcategory": "Algorithmic number theory",
+    "difficulty": "Advanced",
+    "description": "Explains efficient algorithms for number-theoretic problems, including modular arithmetic, primality testing, integer factorisation and computational techniques.",
+    "tags": ["Algorithmic number theory", "Primality testing", "Factorisation", "Algorithms"]
+  },
+  "prime-numbers-a-computational-perspective": {
+    "category": "Computer Science",
+    "subcategory": "Computational number theory",
+    "difficulty": "Advanced",
+    "description": "Examines prime numbers from a computational perspective, with methods for primality testing, integer factorisation and large-scale mathematical computation.",
+    "tags": ["Prime numbers", "Primality testing", "Factorisation", "Computation"]
+  },
+  "prime-numbers-and-computer-methods-for-factorization": {
+    "category": "Computer Science",
+    "subcategory": "Integer factorisation and prime computation",
+    "difficulty": "Advanced",
+    "description": "Explores computer-based methods for finding primes and factoring integers, combining number-theoretic ideas with practical computational algorithms.",
+    "tags": ["Prime numbers", "Integer factorisation", "Algorithms", "Computation"]
+  },
+  "a-course-in-computational-algebraic-number-theory": {
+    "category": "Computer Science",
+    "subcategory": "Computational algebraic number theory",
+    "difficulty": "Research",
+    "description": "A systematic study of computational algebraic number theory, including algebraic number fields, ideals, class groups and algorithms for exact computation.",
+    "tags": ["Algebraic number theory", "Number fields", "Algorithms", "Ideals"]
+  },
+  "the-development-of-the-number-field-sieve": {
+    "category": "Computer Science",
+    "subcategory": "Integer factorisation algorithms",
+    "difficulty": "Research",
+    "description": "A research collection documenting the theory and development of the Number Field Sieve, a major algorithm for factoring large integers.",
+    "tags": ["Number Field Sieve", "Factorisation", "Computational number theory", "Research"]
+  },
+  "every-patient-tells-a-story-medical-mysteries-and-the-art-of-diagnosis": {
+    "category": "Medicine",
+    "subcategory": "Clinical reasoning and diagnosis",
+    "difficulty": "General Reader",
+    "description": "Through real diagnostic stories, Lisa Sanders explores how clinicians gather evidence, interpret symptoms and listen carefully to patients when solving medical mysteries.",
+    "tags": ["Medicine", "Diagnosis", "Clinical reasoning", "Medical nonfiction"]
+  },
+  "the-principia": {
+    "category": "Physics",
+    "subcategory": "Classical mechanics and mathematical physics",
+    "difficulty": "Advanced",
+    "description": "Newton's landmark work sets out the mathematical laws of motion and universal gravitation that shaped classical mechanics and the history of science.",
+    "tags": ["Isaac Newton", "Classical mechanics", "Gravitation", "History of science"]
+  },
+  "the-discovery-of-india": {
+    "category": "History",
+    "subcategory": "Indian history and political thought",
+    "difficulty": "General Reader",
+    "description": "Jawaharlal Nehru reflects on India's history, cultural traditions, philosophical ideas and political development while tracing the formation of modern Indian identity.",
+    "tags": ["India", "History", "Politics", "Culture"]
+  },
+  "and-then-there-were-none": {
+    "category": "Mystery & Crime",
+    "subcategory": "Detective and psychological mystery",
+    "difficulty": "General Reader",
+    "description": "Ten strangers arrive on an isolated island, where a disturbing sequence of events forces them to confront secrets and the possibility that none of them is safe.",
+    "tags": ["Agatha Christie", "Mystery", "Crime", "Classic fiction"]
+  },
+  "murder-on-the-orient-express": {
+    "category": "Mystery & Crime",
+    "subcategory": "Hercule Poirot mysteries",
+    "difficulty": "General Reader",
+    "description": "Hercule Poirot investigates a murder aboard the Orient Express, where a snowbound train and a group of passengers conceal a complicated web of motives.",
+    "tags": ["Agatha Christie", "Hercule Poirot", "Mystery", "Detective fiction"]
+  },
+  "the-murder-of-roger-ackroyd": {
+    "category": "Mystery & Crime",
+    "subcategory": "Hercule Poirot mysteries",
+    "difficulty": "General Reader",
+    "description": "Poirot investigates the death of Roger Ackroyd in a seemingly quiet English village, uncovering secrets and relationships beneath its respectable surface.",
+    "tags": ["Agatha Christie", "Hercule Poirot", "Mystery", "Detective fiction"]
+  },
+  "creativity-unleashing-the-forces-within": {
+    "category": "Philosophy",
+    "subcategory": "Creativity and self-development",
+    "difficulty": "General Reader",
+    "description": "Osho reflects on imagination, individuality and creative freedom, encouraging readers to examine the habits and assumptions that limit original thought.",
+    "tags": ["Osho", "Creativity", "Individuality", "Self-development"]
+  },
+  "courage-the-joy-of-living-dangerously": {
+    "category": "Philosophy",
+    "subcategory": "Fear, freedom and self-development",
+    "difficulty": "General Reader",
+    "description": "Osho discusses fear, uncertainty and personal freedom, presenting courage as the willingness to meet life without depending on complete security.",
+    "tags": ["Osho", "Courage", "Fear", "Freedom"]
+  },
+  "for-the-love-of-physics": {
+    "category": "Physics",
+    "subcategory": "Popular physics",
+    "difficulty": "Beginner",
+    "description": "Walter Lewin introduces core ideas in physics through vivid demonstrations and everyday examples, showing how observation and experiment reveal the structure of the physical world.",
+    "tags": ["Physics", "Experiments", "Popular science", "Mechanics"]
+  },
+  "relativity-the-special-and-general-theory": {
+    "category": "Physics",
+    "subcategory": "Special and general relativity",
+    "difficulty": "Beginner",
+    "description": "Einstein's accessible exposition introduces the central ideas of special and general relativity, including space, time, motion and the relationship between gravity and geometry.",
+    "tags": ["Albert Einstein", "Relativity", "Space-time", "Gravity"]
+  },
+  "annihilation-of-caste": {
+    "category": "Social Thought",
+    "subcategory": "Caste, equality and social reform",
+    "difficulty": "General Reader",
+    "description": "B. R. Ambedkar's influential critique examines caste hierarchy and social exclusion, arguing for equality, dignity and fundamental social transformation.",
+    "tags": ["B. R. Ambedkar", "Caste", "Equality", "Social reform"]
+  },
+  "a-mathematician-s-apology": {
+    "category": "Mathematics",
+    "subcategory": "Mathematical creativity and philosophy",
+    "difficulty": "General Reader",
+    "description": "G. H. Hardy reflects on mathematical beauty, originality, creative work and the meaning of a life devoted to pure mathematics.",
+    "tags": ["G. H. Hardy", "Mathematical philosophy", "Creativity", "Research"]
+  },
+  "2-states-the-story-of-my-marriage": {
+    "category": "Literature",
+    "subcategory": "Contemporary Indian romance",
+    "difficulty": "General Reader",
+    "description": "Krish and Ananya come from different Indian cultural backgrounds and must navigate family expectations, identity and social differences as they try to build a life together.",
+    "tags": ["Chetan Bhagat", "Indian fiction", "Romance", "Family"]
+  },
+  "deep-work": {
+    "category": "Personal Development",
+    "subcategory": "Focus and productivity",
+    "difficulty": "General Reader",
+    "description": "Cal Newport argues for sustained, distraction-free concentration and offers practical ideas for structuring work so that demanding tasks receive meaningful attention.",
+    "tags": ["Cal Newport", "Focus", "Productivity", "Concentration"]
+  },
+  "the-death-of-ivan-ilych": {
+    "category": "Literature",
+    "subcategory": "Russian philosophical fiction",
+    "difficulty": "Intermediate",
+    "description": "Tolstoy's novella follows a dying man as he confronts mortality, social convention and the possibility that the life he considered successful may have been profoundly mistaken.",
+    "tags": ["Leo Tolstoy", "Russian literature", "Mortality", "Philosophy"]
+  },
+  "my-soul-to-save": {
+    "category": "Literature",
+    "subcategory": "Young adult paranormal fantasy",
+    "difficulty": "General Reader",
+    "description": "In the Soul Screamers series, a supernatural mystery involving souls and dangerous bargains tests the loyalties and choices of its young characters.",
+    "tags": ["Rachel Vincent", "Paranormal fantasy", "Young adult", "Soul Screamers"],
+    "series": "Soul Screamers",
+    "series_number": 2
+  },
+  "the-brothers-karamazov": {
+    "category": "Literature",
+    "subcategory": "Russian philosophical fiction",
+    "difficulty": "Advanced",
+    "description": "Dostoevsky's sprawling novel explores faith, doubt, freedom, responsibility and morality through the conflicts of the Karamazov family.",
+    "tags": ["Fyodor Dostoevsky", "Russian literature", "Faith", "Morality"]
+  },
+  "crime-and-punishment": {
+    "category": "Literature",
+    "subcategory": "Russian psychological fiction",
+    "difficulty": "Advanced",
+    "description": "A young former student commits a murder and is drawn into a psychological struggle over guilt, justice, conscience and the possibility of moral renewal.",
+    "tags": ["Fyodor Dostoevsky", "Russian literature", "Guilt", "Psychology"]
+  },
+  "notes-from-underground": {
+    "category": "Literature",
+    "subcategory": "Existential and psychological fiction",
+    "difficulty": "Advanced",
+    "description": "An isolated narrator examines resentment, self-consciousness, irrationality and alienation in a work that challenges confident accounts of human behaviour.",
+    "tags": ["Fyodor Dostoevsky", "Existentialism", "Alienation", "Psychology"]
+  },
+  "the-idiot": {
+    "category": "Literature",
+    "subcategory": "Russian philosophical fiction",
+    "difficulty": "Advanced",
+    "description": "Prince Myshkin's compassion and sincerity collide with a society shaped by pride, money and desire, raising questions about goodness and human nature.",
+    "tags": ["Fyodor Dostoevsky", "Russian literature", "Compassion", "Morality"]
+  },
+  "demons": {
+    "category": "Literature",
+    "subcategory": "Political and philosophical fiction",
+    "difficulty": "Advanced",
+    "description": "Dostoevsky explores ideological fanaticism, nihilism and political disorder through a community destabilised by radical ideas and personal rivalries.",
+    "tags": ["Fyodor Dostoevsky", "Russian literature", "Nihilism", "Politics"]
+  },
+  "the-republic": {
+    "category": "Philosophy",
+    "subcategory": "Political philosophy and justice",
+    "difficulty": "Advanced",
+    "description": "Plato examines justice, education, political order and the nature of knowledge through a dialogue that develops the idea of an ideal city and a well-ordered soul.",
+    "tags": ["Plato", "Justice", "Political philosophy", "Education"]
+  },
+  "statesman": {
+    "category": "Philosophy",
+    "subcategory": "Political philosophy",
+    "difficulty": "Advanced",
+    "description": "Plato investigates political expertise and the nature of statesmanship, asking what knowledge distinguishes a genuine ruler from someone who merely holds power.",
+    "tags": ["Plato", "Political philosophy", "Leadership", "Statesmanship"]
+  },
+  "laws": {
+    "category": "Philosophy",
+    "subcategory": "Political philosophy and law",
+    "difficulty": "Advanced",
+    "description": "Plato considers legislation, education, civic institutions and the organisation of a well-governed community in his longest dialogue.",
+    "tags": ["Plato", "Political philosophy", "Law", "Education"]
+  },
+  "symposium": {
+    "category": "Philosophy",
+    "subcategory": "Love and aesthetics",
+    "difficulty": "Intermediate",
+    "description": "A sequence of speeches explores the meaning of love, desire and beauty, culminating in a philosophical account of the ascent toward what is beautiful.",
+    "tags": ["Plato", "Love", "Beauty", "Aesthetics"]
+  },
+  "phaedo": {
+    "category": "Philosophy",
+    "subcategory": "Metaphysics and the soul",
+    "difficulty": "Advanced",
+    "description": "Plato presents Socrates' final conversations about death, the soul and the practice of philosophy, raising questions about knowledge and immortality.",
+    "tags": ["Plato", "Soul", "Death", "Metaphysics"]
+  },
+  "apology": {
+    "category": "Philosophy",
+    "subcategory": "Socrates and ethics",
+    "difficulty": "Beginner",
+    "description": "Plato's account of Socrates' defence at trial examines conscience, justice, public opinion and the responsibility to pursue truth.",
+    "tags": ["Plato", "Socrates", "Ethics", "Justice"]
+  },
+  "nicomachean-ethics": {
+    "category": "Philosophy",
+    "subcategory": "Virtue ethics",
+    "difficulty": "Advanced",
+    "description": "Aristotle examines happiness, virtue, character, practical wisdom and the activities that make a human life flourish.",
+    "tags": ["Aristotle", "Ethics", "Virtue", "Practical wisdom"]
+  },
+  "politics": {
+    "category": "Philosophy",
+    "subcategory": "Political philosophy",
+    "difficulty": "Advanced",
+    "description": "Aristotle studies the political community, citizenship, constitutions and the institutions through which people organise collective life.",
+    "tags": ["Aristotle", "Politics", "Government", "Citizenship"]
+  },
+  "metaphysics": {
+    "category": "Philosophy",
+    "subcategory": "Metaphysics and ontology",
+    "difficulty": "Advanced",
+    "description": "Aristotle investigates being, substance, causality and first principles in a foundational work on the nature of reality.",
+    "tags": ["Aristotle", "Metaphysics", "Ontology", "Causality"]
+  },
+  "poetics": {
+    "category": "Philosophy",
+    "subcategory": "Literary theory and aesthetics",
+    "difficulty": "Intermediate",
+    "description": "Aristotle analyses poetry and tragedy, focusing on plot, character, imitation and the structural elements that make stories effective.",
+    "tags": ["Aristotle", "Poetry", "Tragedy", "Literary theory"]
+  },
+  "rhetoric": {
+    "category": "Philosophy",
+    "subcategory": "Argumentation and persuasion",
+    "difficulty": "Intermediate",
+    "description": "Aristotle studies the means of persuasion, including argument, character and emotion, and explains how reasoning works in public communication.",
+    "tags": ["Aristotle", "Rhetoric", "Argumentation", "Persuasion"]
+  },
+  "diary-of-a-wimpy-kid": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and school life",
+    "difficulty": "Beginner",
+    "description": "Greg Heffley records the awkward moments, friendships, family problems and comic disasters of starting middle school.",
+    "tags": ["Jeff Kinney", "Humour", "Middle school", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 1
+  },
+  "diary-of-a-wimpy-kid-rodrick-rules": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and family life",
+    "difficulty": "Beginner",
+    "description": "Greg tries to survive life with his older brother Rodrick, whose secrets and troublesome behaviour make home life unpredictable.",
+    "tags": ["Jeff Kinney", "Humour", "Family", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 2
+  },
+  "diary-of-a-wimpy-kid-the-last-straw": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and growing up",
+    "difficulty": "Beginner",
+    "description": "Greg faces his father's expectations and a series of attempts to make him tougher, while looking for ways to avoid unwanted responsibilities.",
+    "tags": ["Jeff Kinney", "Humour", "Family", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 3
+  },
+  "diary-of-a-wimpy-kid-dog-days": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and summer adventures",
+    "difficulty": "Beginner",
+    "description": "Greg's plans for an easy summer run into family rules, friendship complications and the ordinary disasters of a long school break.",
+    "tags": ["Jeff Kinney", "Humour", "Summer", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 4
+  },
+  "diary-of-a-wimpy-kid-the-ugly-truth": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and adolescence",
+    "difficulty": "Beginner",
+    "description": "Greg navigates changing friendships and the uncomfortable responsibilities that arrive as he gets older.",
+    "tags": ["Jeff Kinney", "Humour", "Friendship", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 5
+  },
+  "diary-of-a-wimpy-kid-cabin-fever": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and winter misadventures",
+    "difficulty": "Beginner",
+    "description": "A winter break at home becomes a source of trouble for Greg as family tensions and an unexpected situation turn ordinary days chaotic.",
+    "tags": ["Jeff Kinney", "Humour", "Winter", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 6
+  },
+  "diary-of-a-wimpy-kid-the-third-wheel": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and school events",
+    "difficulty": "Beginner",
+    "description": "Greg's plans for friendship and a school dance become complicated by unexpected guests and the usual misunderstandings.",
+    "tags": ["Jeff Kinney", "Humour", "School", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 7
+  },
+  "diary-of-a-wimpy-kid-hard-luck": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and friendship",
+    "difficulty": "Beginner",
+    "description": "When Greg's closest friendship changes, he looks for guidance in chance, fortune and a series of questionable decisions.",
+    "tags": ["Jeff Kinney", "Humour", "Friendship", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 8
+  },
+  "diary-of-a-wimpy-kid-the-long-haul": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and road trips",
+    "difficulty": "Beginner",
+    "description": "The Heffley family's road trip turns into a chain of mishaps, strange encounters and travel disasters.",
+    "tags": ["Jeff Kinney", "Humour", "Family", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 9
+  },
+  "diary-of-a-wimpy-kid-old-school": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and community life",
+    "difficulty": "Beginner",
+    "description": "Greg faces a community push toward old-fashioned living, where changing routines create a new set of problems.",
+    "tags": ["Jeff Kinney", "Humour", "Community", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 10
+  },
+  "diary-of-a-wimpy-kid-double-down": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and creativity",
+    "difficulty": "Beginner",
+    "description": "Greg pursues creative ambitions and becomes involved in a chain of increasingly ridiculous situations.",
+    "tags": ["Jeff Kinney", "Humour", "Creativity", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 11
+  },
+  "diary-of-a-wimpy-kid-the-getaway": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and holidays",
+    "difficulty": "Beginner",
+    "description": "The Heffleys head away for a tropical holiday, but their attempt at a relaxing break quickly becomes a family adventure.",
+    "tags": ["Jeff Kinney", "Humour", "Travel", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 12
+  },
+  "diary-of-a-wimpy-kid-the-meltdown": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and neighbourhood rivalry",
+    "difficulty": "Beginner",
+    "description": "A major snowstorm transforms Greg's neighbourhood into the setting for a series of escalating conflicts between groups of children.",
+    "tags": ["Jeff Kinney", "Humour", "Snowstorm", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 13
+  },
+  "diary-of-a-wimpy-kid-wrecking-ball": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and home renovation",
+    "difficulty": "Beginner",
+    "description": "Construction and renovation projects create unexpected problems for the Heffley family and disrupt their home life.",
+    "tags": ["Jeff Kinney", "Humour", "Family", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 14
+  },
+  "diary-of-a-wimpy-kid-the-deep-end": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and family travel",
+    "difficulty": "Beginner",
+    "description": "The Heffleys set out on a family vacation that becomes increasingly difficult as their plans go off course.",
+    "tags": ["Jeff Kinney", "Humour", "Travel", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 15
+  },
+  "diary-of-a-wimpy-kid-big-shot": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and sports",
+    "difficulty": "Beginner",
+    "description": "Greg joins school basketball and discovers that making a team and succeeding in sport are much harder than he expected.",
+    "tags": ["Jeff Kinney", "Humour", "Basketball", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 16
+  },
+  "diary-of-a-wimpy-kid-diper-overlode": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and music",
+    "difficulty": "Beginner",
+    "description": "Greg gets caught up in the world of rock music and his older brother's band, where rehearsals, performances and family drama collide.",
+    "tags": ["Jeff Kinney", "Humour", "Music", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 17
+  },
+  "diary-of-a-wimpy-kid-no-brainer": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and school life",
+    "difficulty": "Beginner",
+    "description": "Greg's school faces serious problems, and new attempts to fix the situation lead to a fresh wave of comic chaos.",
+    "tags": ["Jeff Kinney", "Humour", "School", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 18
+  },
+  "diary-of-a-wimpy-kid-hot-mess": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and family relationships",
+    "difficulty": "Beginner",
+    "description": "Greg navigates family tensions, complicated relationships and the unpredictable moments that come with growing up.",
+    "tags": ["Jeff Kinney", "Humour", "Family", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 19
+  },
+  "diary-of-a-wimpy-kid-partypooper": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and celebrations",
+    "difficulty": "Beginner",
+    "description": "Greg gets caught in the social complications and comic disasters surrounding celebrations and family events.",
+    "tags": ["Jeff Kinney", "Humour", "Family", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 20
+  },
+  "diary-of-a-wimpy-kid-fight-or-flight": {
+    "category": "Children's Literature",
+    "subcategory": "Humour and school rivalry",
+    "difficulty": "Beginner",
+    "description": "Greg's private binder of notes about the school's bullies falls into the wrong hands, setting off a race to keep his identity and reputation intact.",
+    "tags": ["Jeff Kinney", "Humour", "School", "Diary of a Wimpy Kid"],
+    "series": "Diary of a Wimpy Kid",
+    "series_number": 21
+  }
+}

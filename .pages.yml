@@ -174,16 +174,26 @@ content:
     filename: "{primary}.md"
     view:
       primary: title
-      fields: [title, author, reading_status, category]
+      fields: [title, author, category, difficulty, reading_status, series]
+      default: { sort: title, order: asc }
     fields:
       - { name: title, type: string, required: true }
       - { name: author, type: string, required: true }
       - name: reading_status
         label: Reading status
         type: select
-        default: Owned
-        options: { values: [Owned, Reading, Read, To read] }
+        default: Unspecified
+        options: { values: [Unspecified, Owned, Reading, Read, To read] }
       - { name: category, type: string }
+      - { name: subcategory, type: string }
+      - name: difficulty
+        label: Reading difficulty
+        type: select
+        options: { values: [Beginner, Intermediate, Advanced, Research, General Reader] }
+      - { name: description, type: text }
+      - { name: tags, type: string, list: true }
+      - { name: series, type: string }
+      - { name: series_number, type: number }
       - name: cover
         type: image
         options: { media: images, path: assets/uploads/images }
