@@ -1,12 +1,8 @@
 ---
-layout: cv
-permalink: /cv/
+layout: page
 title: CV
-nav: true
-nav_order: 5
-cv_pdf: /assets/pdf/example_pdf.pdf # you can also use external links here
-cv_format: rendercv # options: rendercv, jsonresume
-description: This is a description of the page. You can modify it in '_pages/cv.md'. You can also change or remove the top pdf download button.
-toc:
-  sidebar: left
+permalink: /cv/
+nav: false
 ---
+
+A formal academic CV is being assembled. Verified education, research, and other academic records will be added here before the page is made public in the main navigation.

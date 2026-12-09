@@ -1,13 +1,23 @@
 ---
-layout: book-shelf
-title: bookshelf
-permalink: /books/
-nav: false
-collection: books
+layout: page
+title: My Bookshelf
+permalink: /bookshelf/
+description: Books owned, currently being read, and completed.
+nav: true
+nav_order: 7
 ---
 
-> What an astonishing thing a book is. It's a flat object made from a tree with flexible parts on which are imprinted lots of funny dark squiggles. But one glance at it and you're inside the mind of another person, maybe somebody dead for thousands of years. Across the millennia, an author is speaking clearly and silently inside your head, directly to you. Writing is perhaps the greatest of human inventions, binding together people who never knew each other, citizens of distant epochs. Books break the shackles of time. A book is proof that humans are capable of working magic.
->
-> -- Carl Sagan, Cosmos, Part 11: The Persistence of Memory (1980)
+The bookshelf includes both books I own and books I have read. Reading status is shown separately so that ownership is not mistaken for having completed a book.
 
-## Books that I am reading, have read, or will read
+{% assign books = site.books | sort: "title" %}
+{% if books.size == 0 %}
+The bookshelf is ready for entries. Books will appear here as they are added.
+{% else %}
+{% for book in books %}
+<div class="row align-items-start mb-4">
+{% if book.cover %}<div class="col-4 col-md-2"><img src="{{ book.cover | relative_url }}" alt="Cover of {{ book.title | escape }}" class="img-fluid rounded shadow-sm"></div>{% endif %}
+<div class="col"><h3 class="h4">{% if book.url %}<a href="{{ book.url | relative_url }}">{{ book.title }}</a>{% else %}{{ book.title }}{% endif %}</h3>
+<p><strong>{{ book.author }}</strong> · {{ book.reading_status }}{% if book.category %} · {{ book.category }}{% endif %}</p>
+{% if book.remarks %}<p>{{ book.remarks }}</p>{% endif %}</div></div>
+{% endfor %}
+{% endif %}
