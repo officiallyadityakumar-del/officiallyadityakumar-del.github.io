@@ -3,7 +3,7 @@ layout: page
 title: My Bookshelf
 permalink: /bookshelf/
 description: Books owned, currently being read, and completed.
-nav: true
+nav: false
 nav_order: 7
 ---
 
