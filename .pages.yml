@@ -159,9 +159,15 @@ content:
       fields: [title, date, categories]
       default: { sort: date, order: desc }
     fields:
-      - { name: layout, type: string }
+      - name: layout
+        type: string
+        default: post
       - { name: title, type: string, required: true }
-      - { name: date, type: date, required: true }
+      - name: date
+        label: Published date (India time)
+        description: The date is interpreted in Asia/Kolkata and controls when the post appears on the website.
+        type: date
+        required: true
       - { name: description, type: text }
       - { name: categories, type: string, list: true }
       - { name: tags, type: string, list: true }

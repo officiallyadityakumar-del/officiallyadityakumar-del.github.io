@@ -13,6 +13,9 @@ pagination:
 
 <div class="post">
 {% assign posts = paginator.posts %}
+{% if posts == nil or posts.size == 0 %}
+{% assign posts = site.posts %}
+{% endif %}
 {% if posts.size == 0 %}
 <p>There are no blog posts yet. New writing will appear here as it is published.</p>
 {% else %}
@@ -21,6 +24,8 @@ pagination:
 <p>{{ post.description }}</p>
 <p class="post-meta">{{ post.date | date: "%B %d, %Y" }}</p>
 {% endfor %}
+{% if paginator and paginator.total_pages > 1 %}
 {% include pagination.liquid %}
+{% endif %}
 {% endif %}
 </div>

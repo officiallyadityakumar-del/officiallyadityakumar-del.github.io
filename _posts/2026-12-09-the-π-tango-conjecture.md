@@ -1,6 +1,6 @@
 ---
 title: The π-Tango Conjecture
-date: 2026-12-10
+date: 2026-12-10 00:00:00 +0530
 description: >-
   A simple Collatz-inspired iteration governed by the prime-counting function. A
   few unexpected periodic orbits, some interesting arithmetic, and one question:
