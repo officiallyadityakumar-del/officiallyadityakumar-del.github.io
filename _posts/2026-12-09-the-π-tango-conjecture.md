@@ -29,17 +29,17 @@ This led me to the following function.
 
 ## The definition
 
-Let (\\pi(n)) denote the number of primes less than or equal to (n).
+Let \\(\pi(n)\\) denote the number of primes less than or equal to (n).
 
 For example,
 
-\[  
+\\[
 \\pi(10)=4,\\qquad \\pi(20)=8.  
-\]
+\\]
 
 Define
 
-\[  
+\\[
 \\boxed{  
 T(n)=  
 \\begin{cases}  
@@ -47,7 +47,7 @@ T(n)=
 n+\\pi(n),&amp;n\\text{ is odd}.  
 \\end{cases}  
 }  
-\]
+\\]
 
 So the rule is just this: divide even numbers by two, and for odd numbers add the number of primes up to that integer. Then repeat.
 
@@ -57,48 +57,48 @@ I wanted to see what kind of sequences this would produce.
 
 Starting with 9, we get
 
-\[  
+\\[
 \\begin{aligned}  
 9&amp;\\to13\\to19\\to27\\  
 &amp;\\to36\\to18\\to9.  
 \\end{aligned}  
-\]
+\\]
 
 For reference, the prime-counting values involved are
 
-\[  
+\\[
 \\pi(9)=4,\\quad  
 \\pi(13)=6,\\quad  
 \\pi(19)=8,\\quad  
 \\pi(27)=9.  
-\]
+\\]
 
 We eventually return to 9, so the sequence repeats. This gives a cycle of length six:
 
-\[  
+\\[
 \\boxed{9\\to13\\to19\\to27\\to36\\to18\\to9.}  
-\]
+\\]
 
 I also found the following cycles:
 
-\[  
+\\[
 \\boxed{  
 55\\to71\\to91\\to115\\to145  
 \\to179\\to220\\to110\\to55  
 }  
-\]
+\\]
 
 and
 
-\[  
+\\[
 \\boxed{79\\to101\\to127\\to158\\to79.}  
-\]
+\\]
 
 There is also the fixed point
 
-\[  
+\\[
 1\\to1.  
-\]
+\\]
 
 These are four periodic orbits that can be verified directly from the definition.
 
@@ -106,31 +106,31 @@ These are four periodic orbits that can be verified directly from the definition
 
 This led me to formulate what I'm calling the **π-Tango Conjecture**.
 
-Every positive integer, under repeated application of (T), eventually enters one of exactly four periodic orbits:
+Every positive integer, under repeated application of \\(T\\), eventually enters one of exactly four periodic orbits:
 
-\[  
+\\[
 C\_1=(1),  
-\]
+\\]
 
-\[  
+\\[
 C\_2=(9,13,19,27,36,18),  
-\]
+\\]
 
-\[  
+\\[
 C\_3=(55,71,91,115,145,179,220,110),  
-\]
+\\]
 
-\[  
+\\[
 C\_4=(79,101,127,158).  
-\]
+\\]
 
-In other words, for every positive integer (n), there should exist some (k\\geq0) such that
+In other words, for every positive integer \\(n\\), there should exist some \\(k\\geq0\\) such that
 
-\[  
+\\[
 \\boxed{  
 T^k(n)\\in C\_1\\cup C\_2\\cup C\_3\\cup C\_4.  
 }  
-\]
+\\]
 
 This is the actual claim, and it is considerably stronger than simply saying that the sequences eventually become periodic. It also asserts that no other periodic orbits exist.
 
@@ -140,31 +140,31 @@ Neither part has been proved.
 
 The first thing worth looking at is the parity of the prime-counting function.
 
-For odd (n),
+For odd \\(n\\),
 
-\[  
+\\[
 T(n)=n+\\pi(n),  
-\]
+\\]
 
 so modulo two,
 
-\[  
+\\[
 T(n)\\equiv1+\\pi(n)\\pmod2.  
-\]
+\\]
 
-This means that the parity of (\\pi(n)) determines whether the next integer is odd or even.
+This means that the parity of \\(\pi(n)\\) determines whether the next integer is odd or even.
 
-If (\\pi(n)) is even, we get another odd integer and apply the prime-counting operation again.
+If \\(\pi(n)\\) is even, we get another odd integer and apply the prime-counting operation again.
 
-If (\\pi(n)) is odd, the next integer is even, and we start dividing by two.
+If \\(\pi(n)\\) is odd, the next integer is even, and we start dividing by two.
 
-This is important because the behaviour of the sequence depends not only on the size of (\\pi(n)), but also on its exact parity.
+This is important because the behaviour of the sequence depends not only on the size of \\(\pi(n)\\), but also on its exact parity.
 
 We know from the Prime Number Theorem that
 
-\[  
+\\[
 \\pi(n)\\sim\\frac{n}{\\log n}.  
-\]
+\\]
 
 This gives us an asymptotic estimate for the size of the increment. However, it doesn't tell us the parity of (\\pi(n)) at the particular integers visited by an orbit.
 
@@ -180,11 +180,11 @@ We have four explicitly verified cycles, but there is no argument yet ruling out
 
 **2. Are all orbits bounded?**
 
-Can we show that, for every positive integer (n),
+Can we show that, for every positive integer \\(n\\),
 
-\[  
+\\[
 \\sup\_{k\\geq0}T^k(n)&lt;\\infty?  
-\]
+\\]
 
 If every orbit is bounded, eventual periodicity follows because the sequence consists of integers and therefore can only visit finitely many values.
 
@@ -192,13 +192,13 @@ If every orbit is bounded, eventual periodicity follows because the sequence con
 
 Is there an integer (n\_0) for which
 
-\[  
+\\[
 \\sup\_{k\\geq0}T^k(n\_0)=\\infty?  
-\]
+\\]
 
 A single example would disprove the conjecture.
 
-**4. Can we say anything useful about the parity of (\\pi(n)) along an orbit?**
+**4. Can we say anything useful about the parity of \\(\pi(n)\\) along an orbit?**
 
 I suspect this is one of the more useful directions to investigate. The exact parity of the prime-counting function determines the structure of the iteration, so understanding its behaviour along successive iterates might give us some restrictions on possible trajectories.
 
