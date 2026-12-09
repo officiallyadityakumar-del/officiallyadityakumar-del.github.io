@@ -53,29 +53,60 @@ content:
     label: Research projects
     type: collection
     path: _projects
-    create: { label: New Research Entry }
+    create: { label: New Research Project }
     filename: "{primary}.md"
     view:
       primary: title
       fields: [title, status, date]
       default: { sort: date, order: desc }
     fields:
-      - { name: title, type: string, required: true }
-      - { name: date, type: date }
+      - name: title
+        label: Project title
+        type: string
+        required: true
+      - name: date
+        label: Last updated
+        type: date
       - name: status
+        label: Project stage
         type: select
-        options: { values: [Research in progress, Working manuscript, Preprint, Submitted, Published, Completed] }
+        options:
+          values: [Research in progress, Working manuscript, Preprint, Submitted, Published, Completed]
       - name: category
+        label: Research area
         type: select
-        options: { values: [Research, Number theory, Computational mathematics, Other] }
-      - { name: description, type: text }
-      - { name: abstract, type: text }
+        options:
+          values: [Research, Number theory, Computational mathematics, Other]
+      - name: description
+        label: Short description
+        description: One sentence shown on the Research index and at the top of the project page.
+        type: text
+      - name: abstract
+        label: Project overview
+        description: A short, public-facing explanation of the question and approach. Aim for 2–3 sentences.
+        type: text
+      - name: progress_summary
+        label: Progress so far
+        description: Summarise the strongest results established so far. Distinguish proved results from computation and heuristics.
+        type: text
+      - name: open_question
+        label: What remains open
+        description: State the main unresolved question or next direction.
+        type: text
+      - name: computation_note
+        label: Computational note (optional)
+        description: Briefly explain any finite checks and what they do, and do not, establish.
+        type: text
       - name: pdf_file
         label: Manuscript PDF
+        description: Upload or select the current PDF. It appears as the main download link on the project page.
         type: file
         options: { media: documents, path: assets/uploads/documents, extensions: [pdf] }
-      - { name: progress_log, label: Dated progress updates (append notes), type: rich-text }
-      - { name: body, type: rich-text }
+      - name: body
+        label: Page layout (locked)
+        description: Managed by the site. Leave unchanged.
+        type: rich-text
+        readonly: true
   - name: publications
     label: Publications and preprints
     type: collection
