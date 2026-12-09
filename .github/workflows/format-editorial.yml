@@ -33,7 +33,6 @@ jobs:
           npx prettier --write \
             README.md _config.yml .pages.yml \
             _includes/header.liquid assets/css/site-overrides.css \
-            _conjectures/ak-001.md \
             _pages/about.md _pages/about-page.md _pages/blog.md \
             _pages/more.md _pages/notes.md _pages/projects.md \
             _pages/publications.md _pages/moments.md _pages/books.md _pages/cv.md \
