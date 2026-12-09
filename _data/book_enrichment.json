@@ -4,12 +4,7 @@
     "subcategory": "Formula One design and aerodynamics",
     "difficulty": "General Reader",
     "description": "Adrian Newey's account of a career designing championship-winning Formula One cars, with insight into aerodynamics, engineering trade-offs, technical innovation and the pressures of racing.",
-    "tags": [
-      "Formula One",
-      "Aerodynamics",
-      "Automotive engineering",
-      "Design"
-    ]
+    "tags": ["Formula One", "Aerodynamics", "Automotive engineering", "Design"]
   },
   "calculus-made-easy": {
     "category": "Mathematics",
@@ -28,24 +23,14 @@
     "subcategory": "Mathematical logic and proof",
     "difficulty": "Beginner",
     "description": "A structured introduction to mathematical reasoning, logic, quantifiers, sets, relations and the techniques used to construct rigorous proofs.",
-    "tags": [
-      "Proofs",
-      "Logic",
-      "Sets",
-      "Mathematical reasoning"
-    ]
+    "tags": ["Proofs", "Logic", "Sets", "Mathematical reasoning"]
   },
   "book-of-proof": {
     "category": "Mathematics",
     "subcategory": "Mathematical logic and proof",
     "difficulty": "Beginner",
     "description": "A practical guide to proof-writing, covering propositional logic, quantifiers, induction, sets, functions, relations and elementary number theory.",
-    "tags": [
-      "Proofs",
-      "Logic",
-      "Induction",
-      "Discrete mathematics"
-    ]
+    "tags": ["Proofs", "Logic", "Induction", "Discrete mathematics"]
   },
   "the-art-and-craft-of-problem-solving": {
     "category": "Mathematics",
@@ -76,24 +61,14 @@
     "subcategory": "Elementary number theory",
     "difficulty": "Beginner",
     "description": "Introduces the patterns and structure of integers through primes, divisibility, modular arithmetic and accessible problems that connect computation with proof.",
-    "tags": [
-      "Number theory",
-      "Primes",
-      "Divisibility",
-      "Modular arithmetic"
-    ]
+    "tags": ["Number theory", "Primes", "Divisibility", "Modular arithmetic"]
   },
   "elementary-number-theory": {
     "category": "Number Theory",
     "subcategory": "Elementary number theory",
     "difficulty": "Intermediate",
     "description": "A systematic undergraduate treatment of divisibility, prime numbers, congruences, quadratic residues and Diophantine equations.",
-    "tags": [
-      "Number theory",
-      "Primes",
-      "Congruences",
-      "Diophantine equations"
-    ]
+    "tags": ["Number theory", "Primes", "Congruences", "Diophantine equations"]
   },
   "an-introduction-to-the-theory-of-numbers": {
     "category": "Number Theory",
@@ -136,25 +111,14 @@
     "subcategory": "Abstract algebra",
     "difficulty": "Advanced",
     "description": "A comprehensive reference to groups, rings, fields, modules, Galois theory and the algebraic structures that unify many areas of mathematics.",
-    "tags": [
-      "Abstract algebra",
-      "Groups",
-      "Rings",
-      "Fields",
-      "Galois theory"
-    ]
+    "tags": ["Abstract algebra", "Groups", "Rings", "Fields", "Galois theory"]
   },
   "principles-of-mathematical-analysis": {
     "category": "Mathematics",
     "subcategory": "Real analysis",
     "difficulty": "Advanced",
     "description": "A rigorous treatment of real analysis, including sequences, continuity, differentiation, integration, infinite series and metric spaces.",
-    "tags": [
-      "Real analysis",
-      "Rigorous proofs",
-      "Continuity",
-      "Metric spaces"
-    ]
+    "tags": ["Real analysis", "Rigorous proofs", "Continuity", "Metric spaces"]
   },
   "complex-analysis": {
     "category": "Mathematics",
@@ -173,12 +137,7 @@
     "subcategory": "Algorithms and data structures",
     "difficulty": "Advanced",
     "description": "A detailed introduction to algorithm design and analysis, covering sorting, data structures, graph algorithms, dynamic programming and computational complexity.",
-    "tags": [
-      "Algorithms",
-      "Data structures",
-      "Graph theory",
-      "Complexity"
-    ]
+    "tags": ["Algorithms", "Data structures", "Graph theory", "Complexity"]
   },
   "introduction-to-analytic-number-theory": {
     "category": "Number Theory",
@@ -341,12 +300,7 @@
     "subcategory": "Computational algebraic number theory",
     "difficulty": "Research",
     "description": "A systematic study of computational algebraic number theory, including algebraic number fields, ideals, class groups and algorithms for exact computation.",
-    "tags": [
-      "Algebraic number theory",
-      "Number fields",
-      "Algorithms",
-      "Ideals"
-    ]
+    "tags": ["Algebraic number theory", "Number fields", "Algorithms", "Ideals"]
   },
   "the-development-of-the-number-field-sieve": {
     "category": "Computer Science",
@@ -389,24 +343,14 @@
     "subcategory": "Indian history and political thought",
     "difficulty": "General Reader",
     "description": "Jawaharlal Nehru reflects on India's history, cultural traditions, philosophical ideas and political development while tracing the formation of modern Indian identity.",
-    "tags": [
-      "India",
-      "History",
-      "Politics",
-      "Culture"
-    ]
+    "tags": ["India", "History", "Politics", "Culture"]
   },
   "and-then-there-were-none": {
     "category": "Mystery & Crime",
     "subcategory": "Detective and psychological mystery",
     "difficulty": "General Reader",
     "description": "Ten strangers arrive on an isolated island, where a disturbing sequence of events forces them to confront secrets and the possibility that none of them is safe.",
-    "tags": [
-      "Agatha Christie",
-      "Mystery",
-      "Crime",
-      "Classic fiction"
-    ]
+    "tags": ["Agatha Christie", "Mystery", "Crime", "Classic fiction"]
   },
   "murder-on-the-orient-express": {
     "category": "Mystery & Crime",
@@ -437,108 +381,63 @@
     "subcategory": "Creativity and self-development",
     "difficulty": "General Reader",
     "description": "Osho reflects on imagination, individuality and creative freedom, encouraging readers to examine the habits and assumptions that limit original thought.",
-    "tags": [
-      "Osho",
-      "Creativity",
-      "Individuality",
-      "Self-development"
-    ]
+    "tags": ["Osho", "Creativity", "Individuality", "Self-development"]
   },
   "courage-the-joy-of-living-dangerously": {
     "category": "Philosophy",
     "subcategory": "Fear, freedom and self-development",
     "difficulty": "General Reader",
     "description": "Osho discusses fear, uncertainty and personal freedom, presenting courage as the willingness to meet life without depending on complete security.",
-    "tags": [
-      "Osho",
-      "Courage",
-      "Fear",
-      "Freedom"
-    ]
+    "tags": ["Osho", "Courage", "Fear", "Freedom"]
   },
   "for-the-love-of-physics": {
     "category": "Physics",
     "subcategory": "Popular physics",
     "difficulty": "Beginner",
     "description": "Walter Lewin introduces core ideas in physics through vivid demonstrations and everyday examples, showing how observation and experiment reveal the structure of the physical world.",
-    "tags": [
-      "Physics",
-      "Experiments",
-      "Popular science",
-      "Mechanics"
-    ]
+    "tags": ["Physics", "Experiments", "Popular science", "Mechanics"]
   },
   "relativity-the-special-and-general-theory": {
     "category": "Physics",
     "subcategory": "Special and general relativity",
     "difficulty": "Beginner",
     "description": "Einstein's accessible exposition introduces the central ideas of special and general relativity, including space, time, motion and the relationship between gravity and geometry.",
-    "tags": [
-      "Albert Einstein",
-      "Relativity",
-      "Space-time",
-      "Gravity"
-    ]
+    "tags": ["Albert Einstein", "Relativity", "Space-time", "Gravity"]
   },
   "annihilation-of-caste": {
     "category": "Social Thought",
     "subcategory": "Caste, equality and social reform",
     "difficulty": "General Reader",
     "description": "B. R. Ambedkar's influential critique examines caste hierarchy and social exclusion, arguing for equality, dignity and fundamental social transformation.",
-    "tags": [
-      "B. R. Ambedkar",
-      "Caste",
-      "Equality",
-      "Social reform"
-    ]
+    "tags": ["B. R. Ambedkar", "Caste", "Equality", "Social reform"]
   },
   "a-mathematician-s-apology": {
     "category": "Mathematics",
     "subcategory": "Mathematical creativity and philosophy",
     "difficulty": "General Reader",
     "description": "G. H. Hardy reflects on mathematical beauty, originality, creative work and the meaning of a life devoted to pure mathematics.",
-    "tags": [
-      "G. H. Hardy",
-      "Mathematical philosophy",
-      "Creativity",
-      "Research"
-    ]
+    "tags": ["G. H. Hardy", "Mathematical philosophy", "Creativity", "Research"]
   },
   "2-states-the-story-of-my-marriage": {
     "category": "Literature",
     "subcategory": "Contemporary Indian romance",
     "difficulty": "General Reader",
     "description": "Krish and Ananya come from different Indian cultural backgrounds and must navigate family expectations, identity and social differences as they try to build a life together.",
-    "tags": [
-      "Chetan Bhagat",
-      "Indian fiction",
-      "Romance",
-      "Family"
-    ]
+    "tags": ["Chetan Bhagat", "Indian fiction", "Romance", "Family"]
   },
   "deep-work": {
     "category": "Personal Development",
     "subcategory": "Focus and productivity",
     "difficulty": "General Reader",
     "description": "Cal Newport argues for sustained, distraction-free concentration and offers practical ideas for structuring work so that demanding tasks receive meaningful attention.",
-    "tags": [
-      "Cal Newport",
-      "Focus",
-      "Productivity",
-      "Concentration"
-    ]
+    "tags": ["Cal Newport", "Focus", "Productivity", "Concentration"]
   },
   "the-death-of-ivan-ilych": {
     "category": "Literature",
     "subcategory": "Russian philosophical fiction",
     "difficulty": "Intermediate",
     "description": "Tolstoy's novella follows a dying man as he confronts mortality, social convention and the possibility that the life he considered successful may have been profoundly mistaken.",
-    "tags": [
-      "Leo Tolstoy",
-      "Russian literature",
-      "Mortality",
-      "Philosophy"
-    ]
+    "tags": ["Leo Tolstoy", "Russian literature", "Mortality", "Philosophy"]
   },
   "my-soul-to-save": {
     "category": "Literature",
@@ -559,36 +458,21 @@
     "subcategory": "Russian philosophical fiction",
     "difficulty": "Advanced",
     "description": "Dostoevsky's sprawling novel explores faith, doubt, freedom, responsibility and morality through the conflicts of the Karamazov family.",
-    "tags": [
-      "Fyodor Dostoevsky",
-      "Russian literature",
-      "Faith",
-      "Morality"
-    ]
+    "tags": ["Fyodor Dostoevsky", "Russian literature", "Faith", "Morality"]
   },
   "crime-and-punishment": {
     "category": "Literature",
     "subcategory": "Russian psychological fiction",
     "difficulty": "Advanced",
     "description": "A young former student commits a murder and is drawn into a psychological struggle over guilt, justice, conscience and the possibility of moral renewal.",
-    "tags": [
-      "Fyodor Dostoevsky",
-      "Russian literature",
-      "Guilt",
-      "Psychology"
-    ]
+    "tags": ["Fyodor Dostoevsky", "Russian literature", "Guilt", "Psychology"]
   },
   "notes-from-underground": {
     "category": "Literature",
     "subcategory": "Existential and psychological fiction",
     "difficulty": "Advanced",
     "description": "An isolated narrator examines resentment, self-consciousness, irrationality and alienation in a work that challenges confident accounts of human behaviour.",
-    "tags": [
-      "Fyodor Dostoevsky",
-      "Existentialism",
-      "Alienation",
-      "Psychology"
-    ]
+    "tags": ["Fyodor Dostoevsky", "Existentialism", "Alienation", "Psychology"]
   },
   "the-idiot": {
     "category": "Literature",
@@ -607,156 +491,91 @@
     "subcategory": "Political and philosophical fiction",
     "difficulty": "Advanced",
     "description": "Dostoevsky explores ideological fanaticism, nihilism and political disorder through a community destabilised by radical ideas and personal rivalries.",
-    "tags": [
-      "Fyodor Dostoevsky",
-      "Russian literature",
-      "Nihilism",
-      "Politics"
-    ]
+    "tags": ["Fyodor Dostoevsky", "Russian literature", "Nihilism", "Politics"]
   },
   "the-republic": {
     "category": "Philosophy",
     "subcategory": "Political philosophy and justice",
     "difficulty": "Advanced",
     "description": "Plato examines justice, education, political order and the nature of knowledge through a dialogue that develops the idea of an ideal city and a well-ordered soul.",
-    "tags": [
-      "Plato",
-      "Justice",
-      "Political philosophy",
-      "Education"
-    ]
+    "tags": ["Plato", "Justice", "Political philosophy", "Education"]
   },
   "statesman": {
     "category": "Philosophy",
     "subcategory": "Political philosophy",
     "difficulty": "Advanced",
     "description": "Plato investigates political expertise and the nature of statesmanship, asking what knowledge distinguishes a genuine ruler from someone who merely holds power.",
-    "tags": [
-      "Plato",
-      "Political philosophy",
-      "Leadership",
-      "Statesmanship"
-    ]
+    "tags": ["Plato", "Political philosophy", "Leadership", "Statesmanship"]
   },
   "laws": {
     "category": "Philosophy",
     "subcategory": "Political philosophy and law",
     "difficulty": "Advanced",
     "description": "Plato considers legislation, education, civic institutions and the organisation of a well-governed community in his longest dialogue.",
-    "tags": [
-      "Plato",
-      "Political philosophy",
-      "Law",
-      "Education"
-    ]
+    "tags": ["Plato", "Political philosophy", "Law", "Education"]
   },
   "symposium": {
     "category": "Philosophy",
     "subcategory": "Love and aesthetics",
     "difficulty": "Intermediate",
     "description": "A sequence of speeches explores the meaning of love, desire and beauty, culminating in a philosophical account of the ascent toward what is beautiful.",
-    "tags": [
-      "Plato",
-      "Love",
-      "Beauty",
-      "Aesthetics"
-    ]
+    "tags": ["Plato", "Love", "Beauty", "Aesthetics"]
   },
   "phaedo": {
     "category": "Philosophy",
     "subcategory": "Metaphysics and the soul",
     "difficulty": "Advanced",
     "description": "Plato presents Socrates' final conversations about death, the soul and the practice of philosophy, raising questions about knowledge and immortality.",
-    "tags": [
-      "Plato",
-      "Soul",
-      "Death",
-      "Metaphysics"
-    ]
+    "tags": ["Plato", "Soul", "Death", "Metaphysics"]
   },
   "apology": {
     "category": "Philosophy",
     "subcategory": "Socrates and ethics",
     "difficulty": "Beginner",
     "description": "Plato's account of Socrates' defence at trial examines conscience, justice, public opinion and the responsibility to pursue truth.",
-    "tags": [
-      "Plato",
-      "Socrates",
-      "Ethics",
-      "Justice"
-    ]
+    "tags": ["Plato", "Socrates", "Ethics", "Justice"]
   },
   "nicomachean-ethics": {
     "category": "Philosophy",
     "subcategory": "Virtue ethics",
     "difficulty": "Advanced",
     "description": "Aristotle examines happiness, virtue, character, practical wisdom and the activities that make a human life flourish.",
-    "tags": [
-      "Aristotle",
-      "Ethics",
-      "Virtue",
-      "Practical wisdom"
-    ]
+    "tags": ["Aristotle", "Ethics", "Virtue", "Practical wisdom"]
   },
   "politics": {
     "category": "Philosophy",
     "subcategory": "Political philosophy",
     "difficulty": "Advanced",
     "description": "Aristotle studies the political community, citizenship, constitutions and the institutions through which people organise collective life.",
-    "tags": [
-      "Aristotle",
-      "Politics",
-      "Government",
-      "Citizenship"
-    ]
+    "tags": ["Aristotle", "Politics", "Government", "Citizenship"]
   },
   "metaphysics": {
     "category": "Philosophy",
     "subcategory": "Metaphysics and ontology",
     "difficulty": "Advanced",
     "description": "Aristotle investigates being, substance, causality and first principles in a foundational work on the nature of reality.",
-    "tags": [
-      "Aristotle",
-      "Metaphysics",
-      "Ontology",
-      "Causality"
-    ]
+    "tags": ["Aristotle", "Metaphysics", "Ontology", "Causality"]
   },
   "poetics": {
     "category": "Philosophy",
     "subcategory": "Literary theory and aesthetics",
     "difficulty": "Intermediate",
     "description": "Aristotle analyses poetry and tragedy, focusing on plot, character, imitation and the structural elements that make stories effective.",
-    "tags": [
-      "Aristotle",
-      "Poetry",
-      "Tragedy",
-      "Literary theory"
-    ]
+    "tags": ["Aristotle", "Poetry", "Tragedy", "Literary theory"]
   },
   "rhetoric": {
     "category": "Philosophy",
     "subcategory": "Argumentation and persuasion",
     "difficulty": "Intermediate",
     "description": "Aristotle studies the means of persuasion, including argument, character and emotion, and explains how reasoning works in public communication.",
-    "tags": [
-      "Aristotle",
-      "Rhetoric",
-      "Argumentation",
-      "Persuasion"
-    ]
+    "tags": ["Aristotle", "Rhetoric", "Argumentation", "Persuasion"]
   },
   "diary-of-a-wimpy-kid": {
     "category": "Children's Literature",
     "subcategory": "Humour and school life",
     "difficulty": "Beginner",
     "description": "Greg Heffley records the awkward moments, friendships, family problems and comic disasters of starting middle school.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "Middle school",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "Middle school", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 1
   },
@@ -765,12 +584,7 @@
     "subcategory": "Humour and family life",
     "difficulty": "Beginner",
     "description": "Greg tries to survive life with his older brother Rodrick, whose secrets and troublesome behaviour make home life unpredictable.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "Family",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "Family", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 2
   },
@@ -779,12 +593,7 @@
     "subcategory": "Humour and growing up",
     "difficulty": "Beginner",
     "description": "Greg faces his father's expectations and a series of attempts to make him tougher, while looking for ways to avoid unwanted responsibilities.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "Family",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "Family", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 3
   },
@@ -793,12 +602,7 @@
     "subcategory": "Humour and summer adventures",
     "difficulty": "Beginner",
     "description": "Greg's plans for an easy summer run into family rules, friendship complications and the ordinary disasters of a long school break.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "Summer",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "Summer", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 4
   },
@@ -807,12 +611,7 @@
     "subcategory": "Humour and adolescence",
     "difficulty": "Beginner",
     "description": "Greg navigates changing friendships and the uncomfortable responsibilities that arrive as he gets older.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "Friendship",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "Friendship", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 5
   },
@@ -821,12 +620,7 @@
     "subcategory": "Humour and winter misadventures",
     "difficulty": "Beginner",
     "description": "A winter break at home becomes a source of trouble for Greg as family tensions and an unexpected situation turn ordinary days chaotic.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "Winter",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "Winter", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 6
   },
@@ -835,12 +629,7 @@
     "subcategory": "Humour and school events",
     "difficulty": "Beginner",
     "description": "Greg's plans for friendship and a school dance become complicated by unexpected guests and the usual misunderstandings.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "School",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "School", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 7
   },
@@ -849,12 +638,7 @@
     "subcategory": "Humour and friendship",
     "difficulty": "Beginner",
     "description": "When Greg's closest friendship changes, he looks for guidance in chance, fortune and a series of questionable decisions.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "Friendship",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "Friendship", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 8
   },
@@ -863,12 +647,7 @@
     "subcategory": "Humour and road trips",
     "difficulty": "Beginner",
     "description": "The Heffley family's road trip turns into a chain of mishaps, strange encounters and travel disasters.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "Family",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "Family", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 9
   },
@@ -877,12 +656,7 @@
     "subcategory": "Humour and community life",
     "difficulty": "Beginner",
     "description": "Greg faces a community push toward old-fashioned living, where changing routines create a new set of problems.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "Community",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "Community", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 10
   },
@@ -891,12 +665,7 @@
     "subcategory": "Humour and creativity",
     "difficulty": "Beginner",
     "description": "Greg pursues creative ambitions and becomes involved in a chain of increasingly ridiculous situations.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "Creativity",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "Creativity", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 11
   },
@@ -905,12 +674,7 @@
     "subcategory": "Humour and holidays",
     "difficulty": "Beginner",
     "description": "The Heffleys head away for a tropical holiday, but their attempt at a relaxing break quickly becomes a family adventure.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "Travel",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "Travel", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 12
   },
@@ -919,12 +683,7 @@
     "subcategory": "Humour and neighbourhood rivalry",
     "difficulty": "Beginner",
     "description": "A major snowstorm transforms Greg's neighbourhood into the setting for a series of escalating conflicts between groups of children.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "Snowstorm",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "Snowstorm", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 13
   },
@@ -933,12 +692,7 @@
     "subcategory": "Humour and home renovation",
     "difficulty": "Beginner",
     "description": "Construction and renovation projects create unexpected problems for the Heffley family and disrupt their home life.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "Family",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "Family", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 14
   },
@@ -947,12 +701,7 @@
     "subcategory": "Humour and family travel",
     "difficulty": "Beginner",
     "description": "The Heffleys set out on a family vacation that becomes increasingly difficult as their plans go off course.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "Travel",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "Travel", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 15
   },
@@ -961,12 +710,7 @@
     "subcategory": "Humour and sports",
     "difficulty": "Beginner",
     "description": "Greg joins school basketball and discovers that making a team and succeeding in sport are much harder than he expected.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "Basketball",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "Basketball", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 16
   },
@@ -975,12 +719,7 @@
     "subcategory": "Humour and music",
     "difficulty": "Beginner",
     "description": "Greg gets caught up in the world of rock music and his older brother's band, where rehearsals, performances and family drama collide.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "Music",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "Music", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 17
   },
@@ -989,12 +728,7 @@
     "subcategory": "Humour and school life",
     "difficulty": "Beginner",
     "description": "Greg's school faces serious problems, and new attempts to fix the situation lead to a fresh wave of comic chaos.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "School",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "School", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 18
   },
@@ -1003,12 +737,7 @@
     "subcategory": "Humour and family relationships",
     "difficulty": "Beginner",
     "description": "Greg navigates family tensions, complicated relationships and the unpredictable moments that come with growing up.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "Family",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "Family", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 19
   },
@@ -1017,12 +746,7 @@
     "subcategory": "Humour and celebrations",
     "difficulty": "Beginner",
     "description": "Greg gets caught in the social complications and comic disasters surrounding celebrations and family events.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "Family",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "Family", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 20
   },
@@ -1031,12 +755,7 @@
     "subcategory": "Humour and school rivalry",
     "difficulty": "Beginner",
     "description": "Greg's private binder of notes about the school's bullies falls into the wrong hands, setting off a race to keep his identity and reputation intact.",
-    "tags": [
-      "Jeff Kinney",
-      "Humour",
-      "School",
-      "Diary of a Wimpy Kid"
-    ],
+    "tags": ["Jeff Kinney", "Humour", "School", "Diary of a Wimpy Kid"],
     "series": "Diary of a Wimpy Kid",
     "series_number": 21
   }
