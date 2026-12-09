@@ -5,7 +5,7 @@ permalink: /
 subtitle: Student | Mathematics
 profile:
   align: right
-  image: prof_pic.jpg
+  image: prof_pic.webp
   image_circular: false
   more_info: >
     <p><a href="mailto:officially.adityakumar@gmail.com">officially.adityakumar@gmail.com</a></p>
