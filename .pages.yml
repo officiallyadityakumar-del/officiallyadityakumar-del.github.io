@@ -1,0 +1,187 @@
+media:
+  - name: images
+    label: Images
+    input: assets/uploads/images
+    output: /assets/uploads/images
+    extensions: [jpg, jpeg, png, webp, avif]
+    categories: [image]
+    maxsize: 10MB
+    rename: safe
+  - name: documents
+    label: Documents
+    input: assets/uploads/documents
+    output: /assets/uploads/documents
+    extensions: [pdf, zip, txt]
+    categories: [document, compressed]
+    maxsize: 50MB
+    rename: safe
+content:
+  - name: conjectures
+    label: Conjecture archive
+    type: collection
+    path: _conjectures
+    create: { label: New Conjecture }
+    operations: { rename: false }
+    filename:
+      template: "{fields.record_id}.md"
+      field: create
+    view:
+      primary: title
+      fields: [record_id, title, status, date]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: record_id, label: Permanent ID (e.g. AK-002), type: string, required: true, pattern: '^AK-[0-9]{3}$' }
+      - { name: title, type: string, required: true }
+      - { name: date, type: date, required: true }
+      - name: category
+        type: select
+        options: { values: [Analytic number theory, Algebra, Combinatorics, Diophantine equations, Prime numbers, Integer sequences, Other] }
+      - name: status
+        type: select
+        default: Exploratory
+        options: { values: [Exploratory, Computationally tested, Partially established, Open / under investigation, Proven, Disproved] }
+      - { name: summary, type: text }
+      - { name: abstract, type: text }
+      - { name: source_code, label: Code or repository link, type: string }
+      - name: supporting_files
+        label: Supporting files
+        type: file
+        options: { media: documents, multiple: { max: 5 }, extensions: [pdf, zip, txt] }
+      - { name: progress_log, label: Dated progress updates (append notes), type: rich-text }
+      - { name: body, type: rich-text, required: true }
+  - name: research
+    label: Research projects
+    type: collection
+    path: _projects
+    create: { label: New Research Entry }
+    filename: "{primary}.md"
+    view:
+      primary: title
+      fields: [title, status, date]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: date, type: date }
+      - name: status
+        type: select
+        options: { values: [Research in progress, Working manuscript, Preprint, Submitted, Published, Completed] }
+      - name: category
+        type: select
+        options: { values: [Research, Number theory, Computational mathematics, Other] }
+      - { name: description, type: text }
+      - { name: abstract, type: text }
+      - name: pdf_file
+        label: Manuscript PDF
+        type: file
+        options: { media: documents, path: assets/uploads/documents, extensions: [pdf] }
+      - { name: progress_log, label: Dated progress updates (append notes), type: rich-text }
+      - { name: body, type: rich-text }
+  - name: publications
+    label: Publications and preprints
+    type: collection
+    path: _publications
+    create: { label: New Publication }
+    filename: "{primary}.md"
+    view:
+      primary: title
+      fields: [title, authors, status, date]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: authors, type: string, required: true }
+      - { name: date, type: date }
+      - name: status
+        type: select
+        options: { values: [Working paper, Preprint, Submitted, Published] }
+      - { name: abstract, type: text }
+      - { name: remarks, type: text }
+      - name: pdf_file
+        label: PDF
+        type: file
+        options: { media: documents, path: assets/uploads/documents, extensions: [pdf] }
+      - { name: doi, type: string }
+      - { name: body, type: rich-text }
+  - name: notes
+    label: Mathematical notes
+    type: collection
+    path: _notes
+    create: { label: New Mathematical Note }
+    filename: "{primary}.md"
+    view:
+      primary: title
+      fields: [title, topic, date]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: date, type: date }
+      - { name: topic, type: string }
+      - { name: summary, type: text }
+      - { name: body, type: rich-text, required: true }
+  - name: posts
+    label: Blog
+    type: collection
+    path: _posts
+    create: { label: New Blog Post }
+    filename: "{year}-{month}-{day}-{title}.md"
+    view:
+      primary: title
+      fields: [title, date, categories]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: layout, type: string }
+      - { name: title, type: string, required: true }
+      - { name: date, type: date, required: true }
+      - { name: description, type: text }
+      - { name: categories, type: string, list: true }
+      - { name: tags, type: string, list: true }
+      - { name: body, type: rich-text, required: true }
+  - name: books
+    label: My Bookshelf
+    type: collection
+    path: _books
+    create: { label: Add a Book }
+    filename: "{primary}.md"
+    view:
+      primary: title
+      fields: [title, author, reading_status, category]
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: author, type: string, required: true }
+      - name: reading_status
+        label: Reading status
+        type: select
+        default: Owned
+        options: { values: [Owned, Reading, Read, To read] }
+      - { name: category, type: string }
+      - name: cover
+        type: image
+        options: { media: images, path: assets/uploads/images }
+      - { name: remarks, type: text }
+      - { name: rating, type: number }
+  - name: moments
+    label: Curated photo gallery
+    type: collection
+    path: _moments
+    create: { label: Add a Curated Moment }
+    filename: "{primary}.md"
+    view:
+      primary: title
+      fields: [title, date, public]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: date, type: date }
+      - { name: caption, type: text }
+      - name: image
+        type: image
+        options: { media: images, path: assets/uploads/images }
+      - { name: public, label: Approved for public display, type: boolean, default: false }
+      - { name: album, type: string }
+settings:
+  content: { merge: true }
+  commit:
+    identity: user
+    allowCustomMessage: true
+    templates:
+      create: "content: add {path}"
+      update: "content: update {path}"
