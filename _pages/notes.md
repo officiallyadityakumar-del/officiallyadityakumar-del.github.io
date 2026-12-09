@@ -15,6 +15,7 @@ No notes have been published yet.
 {% else %}
 {% for item in items %}
 ## [{{ item.title }}]({{ item.url | relative_url }})
+
 <small>{% if item.date %}{{ item.date | date: "%d %B %Y" }}{% endif %} {% if item.topic %}· {{ item.topic }}{% endif %}</small>
 {{ item.summary }}
 {% endfor %}

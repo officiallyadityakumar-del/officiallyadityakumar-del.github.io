@@ -10,6 +10,7 @@ pagination:
   permalink: /page/:num/
   per_page: 5
 ---
+
 <div class="post">
 {% assign posts = paginator.posts %}
 {% if posts.size == 0 %}

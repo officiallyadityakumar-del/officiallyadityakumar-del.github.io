@@ -15,6 +15,7 @@ No conjectures have been added yet.
 {% else %}
 {% for item in entries %}
 ## [{{ item.record_id }} — {{ item.title }}]({{ item.url | relative_url }})
+
 <small>{{ item.status }}{% if item.date %} · {{ item.date | date: "%d %B %Y" }}{% endif %}</small>
 {{ item.summary }}
 {% endfor %}

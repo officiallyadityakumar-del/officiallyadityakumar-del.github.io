@@ -15,6 +15,7 @@ There are no formal publication records listed at present. The current working m
 {% else %}
 {% for item in items %}
 ## [{{ item.title }}]({{ item.url | relative_url }})
+
 <small>{{ item.status }}{% if item.date %} · {{ item.date | date: "%d %B %Y" }}{% endif %}</small>
 {% if item.authors %}**{{ item.authors }}**{% endif %}
 {{ item.abstract }}

@@ -26,6 +26,7 @@ My mathematical work involves investigating number-theoretic patterns, formulati
 This website is a record of my mathematical work: research manuscripts, conjectures, mathematical notes, and occasional writing. Each project is identified by its actual status; computational evidence is kept distinct from proof, and working manuscripts are not presented as published papers.
 
 ## Research interests
+
 - Analytic number theory
 - Sieve theory
 - Multiplicative number theory
@@ -36,6 +37,7 @@ This website is a record of my mathematical work: research manuscripts, conjectu
 Additional interests include integer sequences, mathematical conjectures, computational mathematics, and complex analysis.
 
 ## Current work
+
 - [Research]({{ '/research/' | relative_url }}): radical squares of consecutive integers.
 - [Conjecture archive]({{ '/conjectures/' | relative_url }}): a structured record of open problems, evidence, and progress.
 - [Mathematical notes]({{ '/notes/' | relative_url }}): derivations and exploratory work.
