@@ -218,14 +218,20 @@
   },
   "anatomy-of-integers": {
     "category": "Number Theory",
-    "subcategory": "Analytic number theory and the structure of integers",
+    "subcategory": "Structure and distribution of integers",
     "difficulty": "Advanced",
-    "description": "Studies the multiplicative structure of integers through arithmetic functions, smooth numbers, prime factors, Dirichlet characters and sieve methods. The full title is Analytic Number Theory: Exploring the Anatomy of Integers.",
+    "description": "An edited volume exploring the prime factors of integers, smooth numbers, divisors and arithmetic functions, with topics including the Erdős–Kac theorem, quadratic forms, zeta functions, Dirichlet series and L-functions.",
     "tags": [
-      "Analytic number theory",
+      "Number theory",
+      "Prime factors",
       "Smooth numbers",
       "Arithmetic functions",
-      "Sieve methods"
+      "Erdős–Kac theorem"
+    ],
+    "editors": [
+      "Jean-Marie De Koninck",
+      "Andrew Granville",
+      "Florian Luca"
     ]
   },
   "analytic-number-theory": {
