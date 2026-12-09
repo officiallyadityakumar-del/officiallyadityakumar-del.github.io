@@ -23,7 +23,6 @@ I am a student with research interests in **analytic number theory**, particular
 
 My mathematical work involves investigating number-theoretic patterns, formulating conjectures, studying integer sequences, and exploring problems through analytical methods and computational experimentation. I am especially interested in the relationship between computational observations and rigorous mathematical arguments.
 
-This website is a record of my mathematical work: research manuscripts, conjectures, mathematical notes, and occasional writing. Each project is identified by its actual status; computational evidence is kept distinct from proof, and working manuscripts are not presented as published papers.
 
 ## Research interests
 
