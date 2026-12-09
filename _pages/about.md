@@ -19,23 +19,18 @@ latest_posts:
   enabled: false
 ---
 
-I am a student with research interests in **analytic number theory**, particularly sieve theory and multiplicative number theory. My specific interests include primes in automatic and digit-restricted sets, squarefree values of polynomials, and Diophantine equations involving arithmetic functions such as the radical.
-
-My mathematical work involves investigating number-theoretic patterns, formulating conjectures, studying integer sequences, and exploring problems through analytical methods and computational experimentation. I am especially interested in the relationship between computational observations and rigorous mathematical arguments.
-
-## Research interests
-
-- Analytic number theory
-- Sieve theory
-- Multiplicative number theory
-- Primes in automatic and digit-restricted sets
-- Squarefree values of polynomials
-- Diophantine equations involving arithmetic functions
-
-Additional interests include integer sequences, mathematical conjectures, computational mathematics, and complex analysis.
+I am a student interested in **analytic number theory**, particularly sieve theory and multiplicative number theory. My current work centres on prime patterns in digit-restricted sets and Diophantine problems involving arithmetic functions.
 
 ## Current work
 
-- [Research]({{ '/research/' | relative_url }}): radical squares of consecutive integers.
-- [Conjecture archive]({{ '/conjectures/' | relative_url }}): a structured record of open problems, evidence, and progress.
-- [Mathematical notes]({{ '/notes/' | relative_url }}): derivations and exploratory work.
+**Radical squares of consecutive integers.** I am studying when
+\[
+\operatorname{rad}(n)+\operatorname{rad}(n+1)=m^2.
+\]
+The work uses cofactor and fixed-radical parametrisations.
+
+**Digit-restricted primes.** I am investigating prime values in a decimal sequence formed from a restricted digit pattern.
+
+## Progress so far
+
+For the radical equation, I have developed explicit solution families and obtained counting bounds in a working manuscript; the sharp global asymptotic remains open. For the digit-restricted sequence, I have derived exact recurrences and checked admissible values computationally through 19 digits. The infinitude of prime values remains unproved.
