@@ -1,49 +1,48 @@
 ---
 layout: page
-title: Radical Squares of Consecutive Integers
-date: 2026-12-09
-category: Research
-description: Cofactor structure, Pell orbits, and fixed-radical rigidity.
-status: Working manuscript
 permalink: /research/radical-squares-of-consecutive-integers/
-pdf_file:
+title: Radical Squares of Consecutive Integers
+date: 2026-11-22
+status: Working manuscript
+category: Research
+description: "A study of when the radicals of two consecutive integers sum to a perfect square."
+abstract: "I study positive integers n for which rad(n) + rad(n + 1) is a square, using two complementary parametrisations: one fixes the coprime cofactor pair, while the other fixes the squarefree radical pair."
+progress_summary: "The manuscript constructs explicit polynomial solution families and establishes a square-root-order lower bound together with an unconditional upper bound A(x) ≪ε x^(2/3+ε). It also gives sharper estimates in a restricted low-cofactor-radical range."
+open_question: "An unrestricted square-root upper bound and an asymptotic formula for A(x) remain open."
+computation_note: "The manuscript records a finite consistency scan through n ≤ 500,000. This is a reproducibility check, not a proof."
+pdf_file: /assets/uploads/documents/radical-squares-paper-ak.pdf
 ---
 
-## Problem
+<div class="research-brief">
+  <p class="research-lede">{{ page.description | escape }}</p>
 
-This project studies the Diophantine equation
-\\[
-\operatorname{rad}(n)+\operatorname{rad}(n+1)=m^2,
-\\]
-where \\(\operatorname{rad}(n)\\) is the product of the distinct prime divisors of \\(n\\).
+  <div class="research-meta">
+    <span class="research-status">Working manuscript</span>
+    <span>Updated {{ page.date | date: "%d %B %Y" }}</span>
+  </div>
 
-## Abstract
+  <div class="research-equation">
+    \(\operatorname{rad}(n)+\operatorname{rad}(n+1)=m^2\)
+  </div>
 
-The manuscript studies solutions through two complementary parametrizations: one fixes the coprime cofactor pair, while the other fixes the coprime squarefree radical pair. It constructs explicit polynomial families, develops an exhaustive cofactor parametrization, and studies the fixed-radical progression using a determinant identity and an \\(S\\)-unit multiplicity bound.
+  <h2>Overview</h2>
+  <p>{{ page.abstract | escape }}</p>
 
-The stated results include a lower bound of square-root order for the counting function, an unconditional upper bound of order \\(x^{2/3+\varepsilon}\\), a square-root upper bound in a restricted low-cofactor-radical range, and a prime-parameter construction giving a square-root-over-logarithm lower bound for the prime-square subproblem.
+  <h2>Progress</h2>
+  <p>{{ page.progress_summary | escape }}</p>
 
-## Main quantitative results stated in the manuscript
+  <h2>Open direction</h2>
+  <p>{{ page.open_question | escape }}</p>
 
-Let \\(A(x)\\) count positive integers \\(n\le x\\) for which \\(\operatorname{rad}(n)+\operatorname{rad}(n+1)\\) is a square. The manuscript states
-\\[
-A(x)\ge 0.157458375507\sqrt{x}-O\!\left(\sqrt{\frac{x}{\log x}}\right),
-\\]
-and, for every \\(\varepsilon>0\\),
-\\[
-A(x)\ll_{\varepsilon}x^{2/3+\varepsilon}.
-\\]
-For fixed \\(0<\theta<1/4\\), the restricted low-cofactor-radical count satisfies a square-root upper bound. The prime-parameter construction gives
-\\[
-A_{\mathrm{pr}}(x)\gg \frac{\sqrt{x}}{\log x}.
-\\]
+  <p class="research-computation">{{ page.computation_note | escape }}</p>
 
-The fixed-radical parametrization writes \\(a=\operatorname{rad}(n)\\), \\(b=\operatorname{rad}(n+1)\\), \\(s=n/a\\), and \\(t=(n+1)/b\\), giving \\(bt-as=1\\). The manuscript does not claim an unrestricted square-root upper bound or an asymptotic formula for \\(A(x)\\); these remain open in its conclusion.
-
-The PDF records a finite consistency scan through \\(n\le500{,}000\\), described as a reproducibility check rather than part of a proof.
-
-## Manuscript
-
-{% if page.pdf_file %}[Download the complete manuscript (PDF)]({{ page.pdf_file | relative_url }}).{% else %}The full typeset manuscript PDF is not attached yet. It can be added through the website's document library.{% endif %}
-
-**Classification:** Working manuscript. No journal, submission, or peer-review status is asserted here.
+  <section class="research-manuscript">
+    <div>
+      <h2>Working manuscript</h2>
+      <p>The full technical development, parametrisations, estimates, and proofs are in the manuscript.</p>
+    </div>
+    <a class="research-pdf-button" href="{{ page.pdf_file | relative_url }}" target="_blank" rel="noopener noreferrer">
+      Read manuscript PDF <span aria-hidden="true">↗</span>
+    </a>
+  </section>
+</div>
