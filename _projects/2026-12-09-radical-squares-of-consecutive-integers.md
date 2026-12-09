@@ -6,7 +6,7 @@ category: Research
 description: Cofactor structure, Pell orbits, and fixed-radical rigidity.
 status: Working manuscript
 permalink: /research/radical-squares-of-consecutive-integers/
-pdf_file: /assets/pdf/Radical_Squares_of_Consecutive_Integers.pdf
+pdf_file:
 ---
 
 ## Problem
@@ -44,6 +44,6 @@ The PDF records a finite consistency scan through \(n\le500{,}000\), described a
 
 ## Manuscript
 
-[Download the complete manuscript (PDF)]({{ page.pdf_file | relative_url }}).
+{% if page.pdf_file %}[Download the complete manuscript (PDF)]({{ page.pdf_file | relative_url }}).{% else %}The full typeset manuscript PDF is not attached yet. It can be added through the website's document library.{% endif %}
 
 **Classification:** Working manuscript. No journal, submission, or peer-review status is asserted here.
