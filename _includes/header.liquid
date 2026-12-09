@@ -1,41 +1,37 @@
 <link rel="stylesheet" href="{{ '/assets/css/site-overrides.css' | relative_url | bust_file_cache }}">
 
 <script>
-(() => {
-  const builtVersion = "{{ site.time | date: '%s' }}";
-  const pageUrl = new URL(window.location.href);
-  const attemptedVersion = pageUrl.searchParams.get("site_version");
+  (() => {
+    const builtVersion = "{{ site.time | date: '%s' }}";
+    const pageUrl = new URL(window.location.href);
+    const attemptedVersion = pageUrl.searchParams.get('site_version');
 
-  fetch("{{ '/version.json' | relative_url }}?check=" + Date.now(), {
-    cache: "no-store",
-    credentials: "same-origin"
-  })
-    .then((response) => (response.ok ? response.json() : null))
-    .then((latest) => {
-      if (!latest || !latest.version) return;
-
-      if (latest.version === builtVersion) {
-        if (attemptedVersion) {
-          pageUrl.searchParams.delete("site_version");
-          window.history.replaceState(
-            null,
-            "",
-            pageUrl.pathname + pageUrl.search + pageUrl.hash
-          );
-        }
-        return;
-      }
-
-      // A unique URL bypasses a cached HTML document after a new deployment.
-      // The guard prevents repeated redirects if an edge cache briefly serves stale HTML.
-      if (attemptedVersion === latest.version) return;
-      pageUrl.searchParams.set("site_version", latest.version);
-      window.location.replace(pageUrl.toString());
+    fetch("{{ '/version.json' | relative_url }}?check=" + Date.now(), {
+      cache: 'no-store',
+      credentials: 'same-origin',
     })
-    .catch(() => {
-      // The page remains usable if the version check is temporarily unavailable.
-    });
-})();
+      .then((response) => (response.ok ? response.json() : null))
+      .then((latest) => {
+        if (!latest || !latest.version) return;
+
+        if (latest.version === builtVersion) {
+          if (attemptedVersion) {
+            pageUrl.searchParams.delete('site_version');
+            window.history.replaceState(null, '', pageUrl.pathname + pageUrl.search + pageUrl.hash);
+          }
+          return;
+        }
+
+        // A unique URL bypasses a cached HTML document after a new deployment.
+        // The guard prevents repeated redirects if an edge cache briefly serves stale HTML.
+        if (attemptedVersion === latest.version) return;
+        pageUrl.searchParams.set('site_version', latest.version);
+        window.location.replace(pageUrl.toString());
+      })
+      .catch(() => {
+        // The page remains usable if the version check is temporarily unavailable.
+      });
+  })();
 </script>
 
 <header>
