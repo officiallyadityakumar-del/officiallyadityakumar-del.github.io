@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Mathematical Notes
+title: Notes
 permalink: /notes/
 description: Working derivations, mathematical explorations, and short notes.
 nav: true
