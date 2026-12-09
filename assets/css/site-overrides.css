@@ -50,7 +50,9 @@
   font-size: 0.91rem;
   line-height: 1.2;
   white-space: nowrap;
-  transition: color 160ms ease, background-color 160ms ease;
+  transition:
+    color 160ms ease,
+    background-color 160ms ease;
 }
 
 #navbar .navbar-menu-list > .nav-item > .nav-link:hover {
