@@ -64,7 +64,9 @@
   font-size: 0.91rem;
   line-height: 1.2;
   white-space: nowrap;
-  transition: color 160ms ease, background-color 160ms ease;
+  transition:
+    color 160ms ease,
+    background-color 160ms ease;
 }
 #navbar .navbar-menu-list > .nav-item > .nav-link:hover {
   color: var(--global-theme-color);
@@ -113,17 +115,48 @@
   background: color-mix(in srgb, var(--global-theme-color) 8%, transparent);
 }
 @media (max-width: 991.98px) {
-  #navbar .container { min-height: 62px; flex-wrap: wrap; }
-  #navbar .navbar-toggler-main { margin-left: auto; }
-  #navbar .navbar-collapse-main { flex-basis: 100%; text-align: left; padding: 0.35rem 0 0.8rem; }
-  #navbar .navbar-menu-list {
-    width: 100%; align-items: stretch; flex-direction: column; gap: 0.12rem; margin: 0; white-space: normal;
+  #navbar .container {
+    min-height: 62px;
+    flex-wrap: wrap;
   }
-  #navbar .navbar-menu-list > .nav-item > .nav-link { display: block; padding: 0.65rem 0.75rem; text-align: left; }
-  #navbar .navbar-menu-list > .nav-item.dropdown { width: 100%; }
-  #navbar .dropdown-menu { position: static; width: 100%; margin: 0.15rem 0 0.35rem; border: 0; box-shadow: none; text-align: left; }
-  #navbar .dropdown-item { white-space: normal; }
+  #navbar .navbar-toggler-main {
+    margin-left: auto;
+  }
+  #navbar .navbar-collapse-main {
+    flex-basis: 100%;
+    text-align: left;
+    padding: 0.35rem 0 0.8rem;
+  }
+  #navbar .navbar-menu-list {
+    width: 100%;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0.12rem;
+    margin: 0;
+    white-space: normal;
+  }
+  #navbar .navbar-menu-list > .nav-item > .nav-link {
+    display: block;
+    padding: 0.65rem 0.75rem;
+    text-align: left;
+  }
+  #navbar .navbar-menu-list > .nav-item.dropdown {
+    width: 100%;
+  }
+  #navbar .dropdown-menu {
+    position: static;
+    width: 100%;
+    margin: 0.15rem 0 0.35rem;
+    border: 0;
+    box-shadow: none;
+    text-align: left;
+  }
+  #navbar .dropdown-item {
+    white-space: normal;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
-  #navbar * { transition: none !important; }
+  #navbar * {
+    transition: none !important;
+  }
 }
