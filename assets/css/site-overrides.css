@@ -160,3 +160,7 @@
     transition: none !important;
   }
 }
+
+#navbar .nav-social-link {
+  font-size: 1rem;
+}
