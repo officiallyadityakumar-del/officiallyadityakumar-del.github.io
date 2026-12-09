@@ -272,3 +272,55 @@
     width: 100%;
   }
 }
+
+/* Research index cards */
+.research-index-intro {
+  max-width: 760px;
+  margin-bottom: 1.5rem;
+  color: var(--global-text-color-light);
+  line-height: 1.7;
+}
+.research-project-list {
+  display: grid;
+  gap: 1rem;
+}
+.research-project-card {
+  padding: 1.15rem 1.3rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.8rem;
+  background: color-mix(in srgb, var(--global-bg-color) 94%, var(--global-theme-color));
+  transition: border-color 150ms ease, transform 150ms ease;
+}
+.research-project-card:hover {
+  border-color: var(--global-theme-color);
+  transform: translateY(-1px);
+}
+.research-project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--global-text-color-light);
+  font-size: 0.84rem;
+}
+.research-project-card h2 {
+  margin: 0.75rem 0 0.35rem;
+  font-size: 1.35rem;
+}
+.research-project-card h2 a {
+  color: var(--global-text-color);
+  text-decoration: none;
+}
+.research-project-card h2 a:hover {
+  color: var(--global-theme-color);
+}
+.research-project-card p {
+  margin: 0 0 0.7rem;
+  max-width: 760px;
+  line-height: 1.65;
+}
+.research-project-link {
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
