@@ -23,11 +23,7 @@ I am a student interested in **analytic number theory**, particularly sieve theo
 
 ## Current work
 
-**Radical squares of consecutive integers.** I am studying when
-\[
-\operatorname{rad}(n)+\operatorname{rad}(n+1)=m^2.
-\]
-The work uses cofactor and fixed-radical parametrisations.
+**Radical squares of consecutive integers.** I am studying when the radical values of two consecutive integers sum to a square, using cofactor and fixed-radical parametrisations.
 
 **Digit-restricted primes.** I am investigating prime values in a decimal sequence formed from a restricted digit pattern.
 
