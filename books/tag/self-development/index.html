@@ -1,0 +1,600 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Self-development | Aditya Kumar </title> <meta name="author" content="Aditya Kumar"> <meta name="description" content="Aditya Kumar — student with interests in analytic number theory, sieve theory, and multiplicative number theory."> <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%88%91&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://officiallyadityakumar-del.github.io/books/tag/self-development/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav "> <link rel="stylesheet" href="/assets/css/site-overrides.css?v=a0194848cd9e0de250da985b324c567b"> <script>
+  (() => {
+    const builtVersion = "1796844421";
+    const pageUrl = new URL(window.location.href);
+    const attemptedVersion = pageUrl.searchParams.get('site_version');
+
+    fetch("/version.txt?check=" + Date.now(), {
+      cache: 'no-store',
+      credentials: 'same-origin',
+    })
+      .then((response) => (response.ok ? response.text() : null))
+      .then((latestText) => {
+        const latestVersion = latestText ? latestText.trim() : '';
+        if (!latestVersion) return;
+
+        if (latestVersion === builtVersion) {
+          if (attemptedVersion) {
+            pageUrl.searchParams.delete('site_version');
+            window.history.replaceState(null, '', pageUrl.pathname + pageUrl.search + pageUrl.hash);
+          }
+          return;
+        }
+
+        // A unique URL bypasses a cached HTML document after a new deployment.
+        // The guard prevents repeated redirects if an edge cache briefly serves stale HTML.
+        if (attemptedVersion === latestVersion) return;
+        pageUrl.searchParams.set('site_version', latestVersion);
+        window.location.replace(pageUrl.toString());
+      })
+      .catch(() => {
+        // The page remains usable if the version check is temporarily unavailable.
+      });
+  })();
+</script> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-lg fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title" href="/"> Aditya Kumar </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/research/">Research </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">Publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/notes/">Notes </a> </li> <li class="nav-item "> <a class="nav-link" href="/blog/">Blog </a> </li> <li class="nav-item "> <a class="nav-link" href="/bookshelf/">My Bookshelf </a> </li> <li class="nav-item dropdown "> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown-217" role="button" data-nav-dropdown-toggle="true" aria-haspopup="true" aria-expanded="false">More</a> <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown-217"> <a class="dropdown-item " href="/bookshelf/">My Bookshelf</a> <a class="dropdown-item " href="/moments/">Moments</a> <a class="dropdown-item " href="/about/">About</a> </div> </li> <li class="nav-item"> <a class="nav-link nav-social-link" href="https://www.instagram.com/adityakumar.212/" title="Instagram" aria-label="Instagram" target="_blank" rel="noopener noreferrer"> <i class="fa-brands fa-instagram" aria-hidden="true"></i> </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link" aria-hidden="true"><i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"><span class="progress-bar"></span></div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title"> <i class="fa-solid fa-hashtag fa-sm"></i> Self-development</h1> <p class="post-description">an archive of books with this tag</p> </header> <article class="archive"> <div class="table-responsive"> <table class="table table-sm table-borderless"> <tr> <th scope="row">Dec 09, 2026</th> <td> <a class="post-link" href="/bookshelf/creativity-unleashing-the-forces-within/">Creativity: Unleashing the Forces Within</a> </td> </tr> </table> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Aditya Kumar. Independent mathematical work by Aditya Kumar. Built with <a href="https://jekyllrb.com/" rel="external nofollow noopener" target="_blank">Jekyll</a> and <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a>; hosted on <a href="https://pages.github.com/" rel="external nofollow noopener" target="_blank">GitHub Pages</a>. <span class="small">\(\mathscr R_{AK}(z)=\sum_{j=1}^{11}\frac{a_j}{z-p_j}\)</span> </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-home",
+    title: "Home",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-research",
+          title: "Research",
+          description: "Selected research projects and working manuscripts.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-publications",
+          title: "Publications",
+          description: "Preprints, submissions, and published work.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-notes",
+          title: "Notes",
+          description: "Working derivations, mathematical explorations, and short notes.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/notes/";
+          },
+        },{id: "nav-blog",
+          title: "Blog",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
+        },{id: "nav-my-bookshelf",
+          title: "My Bookshelf",
+          description: "A searchable catalogue of books I have read across mathematics, science, engineering, philosophy, history and literature.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/bookshelf/";
+          },
+        },{id: "dropdown-my-bookshelf",
+              title: "My Bookshelf",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/bookshelf/";
+              },
+            },{id: "dropdown-moments",
+              title: "Moments",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/moments/";
+              },
+            },{id: "dropdown-about",
+              title: "About",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/about/";
+              },
+            },{id: "books-104-number-theory-problems",
+          title: '104 Number Theory Problems',
+          description: "A collection of demanding number theory problems involving divisibility, congruences, primes and Diophantine equations, designed to develop flexible mathematical reasoning.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/104-number-theory-problems/";
+            },},{id: "books-2-states-the-story-of-my-marriage",
+          title: '2 States: The Story of My Marriage',
+          description: "Krish and Ananya come from different Indian cultural backgrounds and must navigate family expectations, identity and social differences as they try to build a life together.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/2-states-the-story-of-my-marriage/";
+            },},{id: "books-a-computational-introduction-to-number-theory-and-algebra",
+          title: 'A Computational Introduction to Number Theory and Algebra',
+          description: "Connects algebra and number theory with algorithms, including modular arithmetic, finite fields, primality testing, factoring and cryptographic applications.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/a-computational-introduction-to-number-theory-and-algebra/";
+            },},{id: "books-a-course-in-computational-algebraic-number-theory",
+          title: 'A Course in Computational Algebraic Number Theory',
+          description: "A systematic study of computational algebraic number theory, including algebraic number fields, ideals, class groups and algorithms for exact computation.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/a-course-in-computational-algebraic-number-theory/";
+            },},{id: "books-a-friendly-introduction-to-number-theory",
+          title: 'A Friendly Introduction to Number Theory',
+          description: "Introduces the patterns and structure of integers through primes, divisibility, modular arithmetic and accessible problems that connect computation with proof.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/a-friendly-introduction-to-number-theory/";
+            },},{id: "books-a-mathematician-39-s-apology",
+          title: 'A Mathematician&amp;#39;s Apology',
+          description: "G. H. Hardy reflects on mathematical beauty, originality, creative work and the meaning of a life devoted to pure mathematics.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/a-mathematician-s-apology/";
+            },},{id: "books-abstract-algebra",
+          title: 'Abstract Algebra',
+          description: "A comprehensive reference to groups, rings, fields, modules, Galois theory and the algebraic structures that unify many areas of mathematics.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/abstract-algebra/";
+            },},{id: "books-additive-combinatorics",
+          title: 'Additive Combinatorics',
+          description: "Studies additive structure in sets using tools from combinatorics, harmonic analysis and number theory, including sumsets and Fourier-analytic methods.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/additive-combinatorics/";
+            },},{id: "books-algorithmic-number-theory-volume-1-efficient-algorithms",
+          title: 'Algorithmic Number Theory, Volume 1: Efficient Algorithms',
+          description: "Explains efficient algorithms for number-theoretic problems, including modular arithmetic, primality testing, integer factorisation and computational techniques.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/algorithmic-number-theory-volume-1-efficient-algorithms/";
+            },},{id: "books-an-introduction-to-sieve-methods-and-their-applications",
+          title: 'An Introduction to Sieve Methods and Their Applications',
+          description: "Introduces sieve methods and their applications to prime numbers and arithmetic sequences, explaining the ideas behind major classical and modern sieves.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/an-introduction-to-sieve-methods-and-their-applications/";
+            },},{id: "books-an-introduction-to-the-theory-of-numbers",
+          title: 'An Introduction to the Theory of Numbers',
+          description: "A broad treatment of classical number theory, including divisibility, congruences, arithmetic functions, quadratic residues and related foundational results.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/an-introduction-to-the-theory-of-numbers/";
+            },},{id: "books-analytic-number-theory",
+          title: 'Analytic Number Theory',
+          description: "An advanced reference on modern analytic number theory, covering exponential sums, L-functions, sieve methods and powerful analytical techniques.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/analytic-number-theory/";
+            },},{id: "books-anatomy-of-integers",
+          title: 'Anatomy of Integers',
+          description: "Studies the multiplicative structure of integers through arithmetic functions, smooth numbers, prime factors, Dirichlet characters and sieve methods. The full title is Analytic Number Theory: Exploring the Anatomy of Integers.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/anatomy-of-integers/";
+            },},{id: "books-and-then-there-were-none",
+          title: 'And Then There Were None',
+          description: "Ten strangers arrive on an isolated island, where a disturbing sequence of events forces them to confront secrets and the possibility that none of them is safe.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/and-then-there-were-none/";
+            },},{id: "books-annihilation-of-caste",
+          title: 'Annihilation of Caste',
+          description: "B. R. Ambedkar&#39;s influential critique examines caste hierarchy and social exclusion, arguing for equality, dignity and fundamental social transformation.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/annihilation-of-caste/";
+            },},{id: "books-apology",
+          title: 'Apology',
+          description: "Plato&#39;s account of Socrates&#39; defence at trial examines conscience, justice, public opinion and the responsibility to pursue truth.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/apology/";
+            },},{id: "books-book-of-proof",
+          title: 'Book of Proof',
+          description: "A practical guide to proof-writing, covering propositional logic, quantifiers, induction, sets, functions, relations and elementary number theory.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/book-of-proof/";
+            },},{id: "books-calculus-made-easy",
+          title: 'Calculus Made Easy',
+          description: "A friendly introduction to differentiation and integration that builds intuition for the central ideas of calculus through clear explanations and worked examples.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/calculus-made-easy/";
+            },},{id: "books-complex-analysis",
+          title: 'Complex Analysis',
+          description: "Develops the theory of functions of a complex variable, including analytic functions, contour integration, residues, conformal mappings and their applications.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/complex-analysis/";
+            },},{id: "books-courage-the-joy-of-living-dangerously",
+          title: 'Courage: The Joy of Living Dangerously',
+          description: "Osho discusses fear, uncertainty and personal freedom, presenting courage as the willingness to meet life without depending on complete security.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/courage-the-joy-of-living-dangerously/";
+            },},{id: "books-creativity-unleashing-the-forces-within",
+          title: 'Creativity: Unleashing the Forces Within',
+          description: "Osho reflects on imagination, individuality and creative freedom, encouraging readers to examine the habits and assumptions that limit original thought.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/creativity-unleashing-the-forces-within/";
+            },},{id: "books-crime-and-punishment",
+          title: 'Crime and Punishment',
+          description: "A young former student commits a murder and is drawn into a psychological struggle over guilt, justice, conscience and the possibility of moral renewal.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/crime-and-punishment/";
+            },},{id: "books-deep-work",
+          title: 'Deep Work',
+          description: "Cal Newport argues for sustained, distraction-free concentration and offers practical ideas for structuring work so that demanding tasks receive meaningful attention.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/deep-work/";
+            },},{id: "books-demons",
+          title: 'Demons',
+          description: "Dostoevsky explores ideological fanaticism, nihilism and political disorder through a community destabilised by radical ideas and personal rivalries.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/demons/";
+            },},{id: "books-diary-of-a-wimpy-kid-big-shot",
+          title: 'Diary of a Wimpy Kid: Big Shot',
+          description: "Greg joins school basketball and discovers that making a team and succeeding in sport are much harder than he expected.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-big-shot/";
+            },},{id: "books-diary-of-a-wimpy-kid-cabin-fever",
+          title: 'Diary of a Wimpy Kid: Cabin Fever',
+          description: "A winter break at home becomes a source of trouble for Greg as family tensions and an unexpected situation turn ordinary days chaotic.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-cabin-fever/";
+            },},{id: "books-diary-of-a-wimpy-kid-diper-överlöde",
+          title: 'Diary of a Wimpy Kid: Diper Överlöde',
+          description: "Greg gets caught up in the world of rock music and his older brother&#39;s band, where rehearsals, performances and family drama collide.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-diper-overlode/";
+            },},{id: "books-diary-of-a-wimpy-kid-dog-days",
+          title: 'Diary of a Wimpy Kid: Dog Days',
+          description: "Greg&#39;s plans for an easy summer run into family rules, friendship complications and the ordinary disasters of a long school break.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-dog-days/";
+            },},{id: "books-diary-of-a-wimpy-kid-double-down",
+          title: 'Diary of a Wimpy Kid: Double Down',
+          description: "Greg pursues creative ambitions and becomes involved in a chain of increasingly ridiculous situations.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-double-down/";
+            },},{id: "books-diary-of-a-wimpy-kid-fight-or-flight",
+          title: 'Diary of a Wimpy Kid: Fight or Flight',
+          description: "Greg&#39;s private binder of notes about the school&#39;s bullies falls into the wrong hands, setting off a race to keep his identity and reputation intact.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-fight-or-flight/";
+            },},{id: "books-diary-of-a-wimpy-kid-hard-luck",
+          title: 'Diary of a Wimpy Kid: Hard Luck',
+          description: "When Greg&#39;s closest friendship changes, he looks for guidance in chance, fortune and a series of questionable decisions.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-hard-luck/";
+            },},{id: "books-diary-of-a-wimpy-kid-hot-mess",
+          title: 'Diary of a Wimpy Kid: Hot Mess',
+          description: "Greg navigates family tensions, complicated relationships and the unpredictable moments that come with growing up.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-hot-mess/";
+            },},{id: "books-diary-of-a-wimpy-kid-no-brainer",
+          title: 'Diary of a Wimpy Kid: No Brainer',
+          description: "Greg&#39;s school faces serious problems, and new attempts to fix the situation lead to a fresh wave of comic chaos.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-no-brainer/";
+            },},{id: "books-diary-of-a-wimpy-kid-old-school",
+          title: 'Diary of a Wimpy Kid: Old School',
+          description: "Greg faces a community push toward old-fashioned living, where changing routines create a new set of problems.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-old-school/";
+            },},{id: "books-diary-of-a-wimpy-kid-partypooper",
+          title: 'Diary of a Wimpy Kid: Partypooper',
+          description: "Greg gets caught in the social complications and comic disasters surrounding celebrations and family events.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-partypooper/";
+            },},{id: "books-diary-of-a-wimpy-kid-rodrick-rules",
+          title: 'Diary of a Wimpy Kid: Rodrick Rules',
+          description: "Greg tries to survive life with his older brother Rodrick, whose secrets and troublesome behaviour make home life unpredictable.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-rodrick-rules/";
+            },},{id: "books-diary-of-a-wimpy-kid-the-deep-end",
+          title: 'Diary of a Wimpy Kid: The Deep End',
+          description: "The Heffleys set out on a family vacation that becomes increasingly difficult as their plans go off course.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-the-deep-end/";
+            },},{id: "books-diary-of-a-wimpy-kid-the-getaway",
+          title: 'Diary of a Wimpy Kid: The Getaway',
+          description: "The Heffleys head away for a tropical holiday, but their attempt at a relaxing break quickly becomes a family adventure.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-the-getaway/";
+            },},{id: "books-diary-of-a-wimpy-kid-the-last-straw",
+          title: 'Diary of a Wimpy Kid: The Last Straw',
+          description: "Greg faces his father&#39;s expectations and a series of attempts to make him tougher, while looking for ways to avoid unwanted responsibilities.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-the-last-straw/";
+            },},{id: "books-diary-of-a-wimpy-kid-the-long-haul",
+          title: 'Diary of a Wimpy Kid: The Long Haul',
+          description: "The Heffley family&#39;s road trip turns into a chain of mishaps, strange encounters and travel disasters.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-the-long-haul/";
+            },},{id: "books-diary-of-a-wimpy-kid-the-meltdown",
+          title: 'Diary of a Wimpy Kid: The Meltdown',
+          description: "A major snowstorm transforms Greg&#39;s neighbourhood into the setting for a series of escalating conflicts between groups of children.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-the-meltdown/";
+            },},{id: "books-diary-of-a-wimpy-kid-the-third-wheel",
+          title: 'Diary of a Wimpy Kid: The Third Wheel',
+          description: "Greg&#39;s plans for friendship and a school dance become complicated by unexpected guests and the usual misunderstandings.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-the-third-wheel/";
+            },},{id: "books-diary-of-a-wimpy-kid-the-ugly-truth",
+          title: 'Diary of a Wimpy Kid: The Ugly Truth',
+          description: "Greg navigates changing friendships and the uncomfortable responsibilities that arrive as he gets older.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-the-ugly-truth/";
+            },},{id: "books-diary-of-a-wimpy-kid-wrecking-ball",
+          title: 'Diary of a Wimpy Kid: Wrecking Ball',
+          description: "Construction and renovation projects create unexpected problems for the Heffley family and disrupt their home life.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid-wrecking-ball/";
+            },},{id: "books-diary-of-a-wimpy-kid",
+          title: 'Diary of a Wimpy Kid',
+          description: "Greg Heffley records the awkward moments, friendships, family problems and comic disasters of starting middle school.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/diary-of-a-wimpy-kid/";
+            },},{id: "books-elementary-number-theory",
+          title: 'Elementary Number Theory',
+          description: "A systematic undergraduate treatment of divisibility, prime numbers, congruences, quadratic residues and Diophantine equations.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/elementary-number-theory/";
+            },},{id: "books-every-patient-tells-a-story-medical-mysteries-and-the-art-of-diagnosis",
+          title: 'Every Patient Tells a Story: Medical Mysteries and the Art of Diagnosis',
+          description: "Through real diagnostic stories, Lisa Sanders explores how clinicians gather evidence, interpret symptoms and listen carefully to patients when solving medical mysteries.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/every-patient-tells-a-story-medical-mysteries-and-the-art-of-diagnosis/";
+            },},{id: "books-for-the-love-of-physics",
+          title: 'For the Love of Physics',
+          description: "Walter Lewin introduces core ideas in physics through vivid demonstrations and everyday examples, showing how observation and experiment reveal the structure of the physical world.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/for-the-love-of-physics/";
+            },},{id: "books-how-to-build-a-car",
+          title: 'How to Build a Car',
+          description: "Adrian Newey&#39;s account of a career designing championship-winning Formula One cars, with insight into aerodynamics, engineering trade-offs, technical innovation and the pressures of racing.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/how-to-build-a-car/";
+            },},{id: "books-how-to-prove-it-a-structured-approach",
+          title: 'How to Prove It: A Structured Approach',
+          description: "A structured introduction to mathematical reasoning, logic, quantifiers, sets, relations and the techniques used to construct rigorous proofs.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/how-to-prove-it-a-structured-approach/";
+            },},{id: "books-introduction-to-algorithms",
+          title: 'Introduction to Algorithms',
+          description: "A detailed introduction to algorithm design and analysis, covering sorting, data structures, graph algorithms, dynamic programming and computational complexity.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/introduction-to-algorithms/";
+            },},{id: "books-introduction-to-analytic-and-probabilistic-number-theory",
+          title: 'Introduction to Analytic and Probabilistic Number Theory',
+          description: "Explores analytic and probabilistic tools for understanding arithmetic functions and the distribution of integers, with substantial development of modern techniques.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/introduction-to-analytic-and-probabilistic-number-theory/";
+            },},{id: "books-introduction-to-analytic-number-theory",
+          title: 'Introduction to Analytic Number Theory',
+          description: "Introduces analytic methods in number theory through arithmetic functions, Dirichlet series, congruences and the study of prime numbers.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/introduction-to-analytic-number-theory/";
+            },},{id: "books-laws",
+          title: 'Laws',
+          description: "Plato considers legislation, education, civic institutions and the organisation of a well-governed community in his longest dialogue.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/laws/";
+            },},{id: "books-linear-algebra-done-right",
+          title: 'Linear Algebra Done Right',
+          description: "Presents linear algebra through vector spaces and linear transformations, developing eigenvalues, invariant subspaces and the structure of finite-dimensional spaces.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/linear-algebra-done-right/";
+            },},{id: "books-metaphysics",
+          title: 'Metaphysics',
+          description: "Aristotle investigates being, substance, causality and first principles in a foundational work on the nature of reality.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/metaphysics/";
+            },},{id: "books-multiplicative-number-theory",
+          title: 'Multiplicative Number Theory',
+          description: "A classic treatment of multiplicative number theory, focusing on arithmetic functions, Dirichlet characters, L-functions and the distribution of primes.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/multiplicative-number-theory/";
+            },},{id: "books-murder-on-the-orient-express",
+          title: 'Murder on the Orient Express',
+          description: "Hercule Poirot investigates a murder aboard the Orient Express, where a snowbound train and a group of passengers conceal a complicated web of motives.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/murder-on-the-orient-express/";
+            },},{id: "books-my-soul-to-save",
+          title: 'My Soul to Save',
+          description: "In the Soul Screamers series, a supernatural mystery involving souls and dangerous bargains tests the loyalties and choices of its young characters.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/my-soul-to-save/";
+            },},{id: "books-nicomachean-ethics",
+          title: 'Nicomachean Ethics',
+          description: "Aristotle examines happiness, virtue, character, practical wisdom and the activities that make a human life flourish.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/nicomachean-ethics/";
+            },},{id: "books-not-always-buried-deep-a-second-course-in-elementary-number-theory",
+          title: 'Not Always Buried Deep: A Second Course in Elementary Number Theory',
+          description: "A second course in elementary number theory that explores deeper results and less familiar connections beyond a standard introductory syllabus.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/not-always-buried-deep-a-second-course-in-elementary-number-theory/";
+            },},{id: "books-notes-from-underground",
+          title: 'Notes from Underground',
+          description: "An isolated narrator examines resentment, self-consciousness, irrationality and alienation in a work that challenges confident accounts of human behaviour.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/notes-from-underground/";
+            },},{id: "books-opera-de-cribro",
+          title: 'Opera de Cribro',
+          description: "A substantial research-level account of sieve theory, presenting its foundations, refinements and applications to problems involving primes and arithmetic sequences.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/opera-de-cribro/";
+            },},{id: "books-phaedo",
+          title: 'Phaedo',
+          description: "Plato presents Socrates&#39; final conversations about death, the soul and the practice of philosophy, raising questions about knowledge and immortality.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/phaedo/";
+            },},{id: "books-poetics",
+          title: 'Poetics',
+          description: "Aristotle analyses poetry and tragedy, focusing on plot, character, imitation and the structural elements that make stories effective.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/poetics/";
+            },},{id: "books-politics",
+          title: 'Politics',
+          description: "Aristotle studies the political community, citizenship, constitutions and the institutions through which people organise collective life.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/politics/";
+            },},{id: "books-prime-numbers-a-computational-perspective",
+          title: 'Prime Numbers: A Computational Perspective',
+          description: "Examines prime numbers from a computational perspective, with methods for primality testing, integer factorisation and large-scale mathematical computation.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/prime-numbers-a-computational-perspective/";
+            },},{id: "books-prime-numbers-and-computer-methods-for-factorization",
+          title: 'Prime Numbers and Computer Methods for Factorization',
+          description: "Explores computer-based methods for finding primes and factoring integers, combining number-theoretic ideas with practical computational algorithms.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/prime-numbers-and-computer-methods-for-factorization/";
+            },},{id: "books-principles-of-mathematical-analysis",
+          title: 'Principles of Mathematical Analysis',
+          description: "A rigorous treatment of real analysis, including sequences, continuity, differentiation, integration, infinite series and metric spaces.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/principles-of-mathematical-analysis/";
+            },},{id: "books-relativity-the-special-and-the-general-theory",
+          title: 'Relativity: The Special and the General Theory',
+          description: "Einstein&#39;s accessible exposition introduces the central ideas of special and general relativity, including space, time, motion and the relationship between gravity and geometry.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/relativity-the-special-and-general-theory/";
+            },},{id: "books-rhetoric",
+          title: 'Rhetoric',
+          description: "Aristotle studies the means of persuasion, including argument, character and emotion, and explains how reasoning works in public communication.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/rhetoric/";
+            },},{id: "books-sieve-methods",
+          title: 'Sieve Methods',
+          description: "A foundational reference on sieve methods, their mathematical framework and their applications to the distribution of primes and other arithmetic sequences.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/sieve-methods/";
+            },},{id: "books-statesman",
+          title: 'Statesman',
+          description: "Plato investigates political expertise and the nature of statesmanship, asking what knowledge distinguishes a genuine ruler from someone who merely holds power.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/statesman/";
+            },},{id: "books-symposium",
+          title: 'Symposium',
+          description: "A sequence of speeches explores the meaning of love, desire and beauty, culminating in a philosophical account of the ascent toward what is beautiful.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/symposium/";
+            },},{id: "books-the-art-and-craft-of-problem-solving",
+          title: 'The Art and Craft of Problem Solving',
+          description: "Develops problem-solving strategies through heuristics, mathematical creativity and challenging problems drawn from olympiad-style mathematics.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/the-art-and-craft-of-problem-solving/";
+            },},{id: "books-the-brothers-karamazov",
+          title: 'The Brothers Karamazov',
+          description: "Dostoevsky&#39;s sprawling novel explores faith, doubt, freedom, responsibility and morality through the conflicts of the Karamazov family.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/the-brothers-karamazov/";
+            },},{id: "books-the-death-of-ivan-ilych",
+          title: 'The Death of Ivan Ilych',
+          description: "Tolstoy&#39;s novella follows a dying man as he confronts mortality, social convention and the possibility that the life he considered successful may have been profoundly mistaken.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/the-death-of-ivan-ilych/";
+            },},{id: "books-the-development-of-the-number-field-sieve",
+          title: 'The Development of the Number Field Sieve',
+          description: "A research collection documenting the theory and development of the Number Field Sieve, a major algorithm for factoring large integers.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/the-development-of-the-number-field-sieve/";
+            },},{id: "books-the-discovery-of-india",
+          title: 'The Discovery of India',
+          description: "Jawaharlal Nehru reflects on India&#39;s history, cultural traditions, philosophical ideas and political development while tracing the formation of modern Indian identity.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/the-discovery-of-india/";
+            },},{id: "books-the-idiot",
+          title: 'The Idiot',
+          description: "Prince Myshkin&#39;s compassion and sincerity collide with a society shaped by pride, money and desire, raising questions about goodness and human nature.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/the-idiot/";
+            },},{id: "books-the-murder-of-roger-ackroyd",
+          title: 'The Murder of Roger Ackroyd',
+          description: "Poirot investigates the death of Roger Ackroyd in a seemingly quiet English village, uncovering secrets and relationships beneath its respectable surface.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/the-murder-of-roger-ackroyd/";
+            },},{id: "books-principia",
+          title: 'Principia',
+          description: "Newton&#39;s landmark work sets out the mathematical laws of motion and universal gravitation that shaped classical mechanics and the history of science.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/the-principia/";
+            },},{id: "books-the-republic",
+          title: 'The Republic',
+          description: "Plato examines justice, education, political order and the nature of knowledge through a dialogue that develops the idea of an ideal city and a well-ordered soul.",
+          section: "Books",handler: () => {
+              window.location.href = "/bookshelf/the-republic/";
+            },},{id: "projects-radical-squares-of-consecutive-integers",
+          title: 'Radical Squares of Consecutive Integers',
+          description: "A study of when the radicals of two consecutive integers sum to a perfect square.",
+          section: "Projects",handler: () => {
+              window.location.href = "/research/radical-squares-of-consecutive-integers/";
+            },},{id: "teachings-data-science-fundamentals",
+          title: 'Data Science Fundamentals',
+          description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/data-science-fundamentals/";
+            },},{id: "teachings-introduction-to-machine-learning",
+          title: 'Introduction to Machine Learning',
+          description: "This course provides an introduction to machine learning concepts, algorithms, and applications. Students will learn about supervised and unsupervised learning, model evaluation, and practical implementations.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/introduction-to-machine-learning/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%6F%66%66%69%63%69%61%6C%6C%79.%61%64%69%74%79%61%6B%75%6D%61%72@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/adityakumarnt", "_blank");
+        },
+      },{
+        id: 'social-instagram',
+        title: 'Instagram',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://instagram.com/adityakumar.212", "_blank");
+        },
+      },{
+        id: 'social-rss',
+        title: 'RSS Feed',
+        section: 'Socials',
+        handler: () => {
+          window.open("/feed.xml", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>
