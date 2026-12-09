@@ -3,7 +3,7 @@ layout: page
 title: Moments
 permalink: /moments/
 description: A curated selection of photographs.
-nav: true
+nav: false
 nav_order: 8
 ---
 
