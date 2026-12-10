@@ -25,6 +25,7 @@ computation_note: >-
   a reproducibility check, not a proof.
 pdf_file: /assets/uploads/documents/the-heavy-tail-conjecture.pdf
 ---
+
 <div class="research-brief">
   <p class="research-lede">{{ page.description | escape }}</p>
 
