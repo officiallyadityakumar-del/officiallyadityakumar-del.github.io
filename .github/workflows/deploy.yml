@@ -7,6 +7,7 @@ on:
       - main
     paths:
       - "assets/**"
+      - ".github/scripts/**"
       - "_data/**"
       - "**/*.json"
       - "**/*.yaml"
@@ -38,6 +39,7 @@ on:
       - main
     paths:
       - "assets/**"
+      - ".github/scripts/**"
       - "_data/**"
       - "**/*.json"
       - "**/*.yaml"
@@ -67,9 +69,12 @@ on:
     inputs:
       payload:
         description: Pages CMS action context
-        required: false
+        required: true
         type: string
-        default: "{}"
+
+concurrency:
+  group: site-deploy-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: write
@@ -111,6 +116,7 @@ jobs:
           pip3 install --upgrade nbconvert
           export JEKYLL_ENV=production
           bundle exec jekyll build
+          ruby .github/scripts/validate-published-assets.rb
       - name: Purge unused CSS 🧹
         run: |
           npm install -g purgecss
