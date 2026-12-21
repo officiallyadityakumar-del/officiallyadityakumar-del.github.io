@@ -47,4 +47,3 @@ T^k(n)\in C_1\cup C_2\cup C_3\cup C_4.
 
 The conjecture also asserts that no other periodic orbits exist.
 
-**The π-Tango Conjecture is open. Neither the assertion that every orbit enters one of these four cycles nor the claim that no other cycles exist has been proved.**
