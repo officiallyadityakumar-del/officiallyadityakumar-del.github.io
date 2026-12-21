@@ -25,5 +25,5 @@ abstract: >-
     <span class="research-status">Uploading soon</span>
   </div>
   <h2>Abstract</h2>
-  <p>{{ page.abstract | escape }}</p>
+  <div class="research-abstract">{{ page.abstract | markdownify }}</div>
 </div>
