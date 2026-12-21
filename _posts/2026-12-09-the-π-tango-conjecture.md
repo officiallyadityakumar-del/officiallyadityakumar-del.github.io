@@ -46,4 +46,3 @@ T^k(n)\in C_1\cup C_2\cup C_3\cup C_4.
 \]
 
 The conjecture also asserts that no other periodic orbits exist.
-
