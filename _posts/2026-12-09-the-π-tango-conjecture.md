@@ -9,14 +9,12 @@ tags:
   - Conjectures
 ---
 
-# The π-Tango Conjecture
-
 Let \\(\pi(n)\\) denote the number of primes less than or equal to the positive integer \\(n\\). Define the map \\(T:\mathbb{N}\to\mathbb{N}\\) by
 
 \\[
 T(n)=
 \begin{cases}
-\dfrac{n}{2}, & n \text{ is even},\\[5pt]
+\dfrac{n}{2}, & n \text{ is even},\\
 n+\pi(n), & n \text{ is odd}.
 \end{cases}
 \\]
